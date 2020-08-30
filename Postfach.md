@@ -1,4 +1,4 @@
-[Inhalt](#Inhalt)
+* [Inhalt](#Inhalt)
 
 Auf der Keks-Fabrik kannst du dir dein eigenes Postach erstellen
 
