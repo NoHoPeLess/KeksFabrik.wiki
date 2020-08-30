@@ -1,5 +1,5 @@
 # Wiki
 
-* Postfächer
+* [Postfach](https://github.com/NoHoPeLess/KeksFabrik/wiki/Postfach)
 * * Wie erstelle ich eins?
 * Länderein
