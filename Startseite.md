@@ -6,6 +6,8 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ![](https://keks-fabrik.net/img/wiki/survival01.jpg)
 
+`Der Spawn vom Survival Server am 31.08.2020`
+
 ***
 
 Ich versuche gerade erstmal diese Seite zu Verstehen um das Wiki zu Erstellen.
