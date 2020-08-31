@@ -8,4 +8,4 @@ Bitte habt Geduld...
 
 (Derzeit ist dieses Wiki absolut in der Testphase + Bilder usw.)
 
-Solltet ihr Ideen haben oä. schreibt mir bitte hier [NoHoPeLess #4075](test)
+Solltet ihr Ideen haben oä. schreibt mir bitte hier bitte hier [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
