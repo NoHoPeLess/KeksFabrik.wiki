@@ -8,7 +8,7 @@ Auf der Keks-Fabrik (Survival) kannst du dir dein eigenes Postach erstellen.
 
 Mit diesem kannst du Nachrichten, Items, Sounds, koordinaten versenden (online/offline).
 
-Ich versuche euch hier euch zu Erklären wie man dies am besten machen kann.
+Ich versuche euch hier zu Erklären wie man dies am besten machen kann.
 
 ![Eigenes Postfach](https://keks-fabrik.net/img/wiki/postfach01.jpg)
 
