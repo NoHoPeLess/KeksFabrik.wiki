@@ -16,7 +16,7 @@ Ich versuche euch hier euch zu Erklären wie man dies am besten machen kann.
 
 ### [Befehle](#Befehle)
 
-Ihr könnt den Befehl /mail sowie /mailme Benutzen.
+Ihr könnt den Befehl **/mail** sowie **/mailme** Benutzen.
 
 **/mailme help** - Hilfeseite für Mails
 
