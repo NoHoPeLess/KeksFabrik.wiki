@@ -4,9 +4,9 @@
 * [Befehle](#Befehle)
 * [Postfach_Tutorial](#Postfach_Tutorial)
 
-Auf der Keks-Fabrik kannst du dir dein eigenes Postach erstellen.
+Auf der Keks-Fabrik (Survival) kannst du dir dein eigenes Postach erstellen.
 
-Mit diesem kannst du Nachrichten, Items, Sounds, koordinaten versenden.
+Mit diesem kannst du Nachrichten, Items, Sounds, koordinaten versenden (online/offline).
 
 Ich versuche euch hier euch zu Erklären wie man dies am besten machen kann.
 
