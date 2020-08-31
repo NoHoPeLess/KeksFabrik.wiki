@@ -1,6 +1,10 @@
-Willkommen zur Keks-Fabrik Wiki Seite
+Willkommen zur Keks-Fabrik Wiki Seite.
+
+Hier werden alle relevanten Themen zum Netzwerk möglichst genau erklärt.
 
 ![](https://keks-fabrik.net/img/wiki/survival01.jpg)
+
+***
 
 Ich versuche gerade erstmal diese Seite zu Verstehen um das Wiki zu Erstellen.
 
