@@ -34,4 +34,16 @@ Ihr könnt den Befehl **/mail** sowie **/mailme** Benutzen.
 
 ### [Postfach_Tutorial](#Postfach_Tutorial)
 
-test
+Willst du ein eigenes Postfach auf deinem Land haben?
+
+Das geht auch ganz einfach, erstelle dir einen Zaun und platziere diesen auf deinem Land.
+
+![Eigenes Postfach](https://keks-fabrik.net/img/wiki/postfach03.jpg)
+
+Jetzt kannst du eine Truhe auf den Zaun Setzen.
+
+![Eigenes Postfach](https://keks-fabrik.net/img/wiki/postfach04.jpg)
+
+Gucke nun zur Truhe und gebe den Befehl **/mailme mailbox set** ein.
+
+Du besitzt jetzt ein eigenes Visuelles Postfach :) natürlich kannst du auch alles über die [Befehle](#Befehle) Lösen.
