@@ -62,7 +62,7 @@ Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl `/lands wild` (du wi
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands02.jpg)
 
-Solltest du einen geeigneten Baugrund gefunden habe benutze `/lands create`
+Solltest du ein geeignetes Baugrund gefunden haben, benutze `/lands create`
 
 (alternativ kannst du auch einen Namen vergeben für dein Land mit: `/lands create NAME`, wir haben in diesem Fall den Namen "**Test**" genommen)
 
