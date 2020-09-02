@@ -68,11 +68,13 @@ Alternativ kannst du auch einen Namen vergeben für dein Land mit: `/lands creat
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands03.jpg)
 
-Im Chat wird dir nochmals folgendes mitgeteilt: (Der erste Chunk kostet nichts, jedoch die Land Erstellung kostet 500 Kekse)
+Im Chat wird dir nochmals folgendes mitgeteilt: 
+
+(Der erste Chunk kostet nichts, jedoch die Land Erstellung kostet 500 Kekse)
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands04.jpg)
 
-Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land. 
+Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land (Chunks sind 16x16 Blöcke groß).
 
 Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
 
