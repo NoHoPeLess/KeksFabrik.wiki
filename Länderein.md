@@ -84,4 +84,21 @@ _TIPP: Erstelle dir trotzdem ein Heimpunkt mit /sethome NAME (NAME steht für ei
 
 ### [Land_Erweitern](#Land_Erweitern)
 
-Folgt...
+Willst du dein Land erweitern gebe am besten /lands view ein um dir diene Landesgrenzen anzuzeigen.
+
+![Lands](https://keks-fabrik.net/img/wiki/lands05.jpg)
+
+Benutze nun den Befehl: `/lands claim` , du wirst feststellen das du nicht genügend Kekse (Geld) hast.
+
+![Lands](https://keks-fabrik.net/img/wiki/lands06.jpg)
+
+Du musst zuerst Kekse in die Landesbank einzahlen mit `/lands deposit BETRAG` (dies geht jedoch nur auf deinem zuvor erstelltem Land).
+
+Solltest du dies gemacht haben kannst du jetzt zu der freien Stelle gehen und `/lands claim` nutzen.
+
+![Lands](https://keks-fabrik.net/img/wiki/lands07.jpg)
+
+Du hast dein Land erfolgreich erweitert.
+
+* Jeder weitere Chunk kostet 100% mehr (es verdoppelt sich)
+* Alle Ränge können weniger und mehr Chunks beanspruchen, mehr dazu bei den Rängen
