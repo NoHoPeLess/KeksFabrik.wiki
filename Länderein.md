@@ -37,7 +37,7 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 **`/lands info <LAND>`** - Infos über das Land indem du stehst oder das Land was du per Name gewählt hast
 
-**`/lands map`** - Eine Landkarte der Lands
+**`/lands map`** - Eine Landkarte der Länderein
 
 **`/lands view`** - Zeigt dir die Landesgrenzen eines Landes an
 
