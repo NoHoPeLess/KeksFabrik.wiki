@@ -59,13 +59,13 @@ Wie erstelle ich mir mein eigenes Land?
 
 Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser bist du am Anfang).
 
-Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl `/lands wild` (du wirst zufällig Teleportiert).
+Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl **`/lands wild`** (du wirst zufällig Teleportiert).
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands02.jpg)
 
-Solltest du ein geeigneten Baugrund gefunden haben, benutze `/lands create`
+Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create`**
 
-Alternativ kannst du auch einen Namen vergeben für dein Land mit: `/lands create NAME`, wir haben in diesem Fall den Namen "**Test**" genommen.
+Alternativ kannst du auch einen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**Test**" genommen.
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands03.jpg)
 
@@ -77,25 +77,25 @@ Im Chat wird dir nochmals folgendes mitgeteilt:
 
 Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land (Chunks sind 16x16 Blöcke groß).
 
-Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
+Du kommst jederzeit zu deinem Land zurück mit dem Befehl **`/lands spawn`**.
 
-_TIPP: Erstelle dir trotzdem ein Heimpunkt mit /sethome NAME (NAME steht für einen Namen den du dir aussuchst)_
+_TIPP: Erstelle dir trotzdem ein Heimpunkt mit **`/sethome NAME`** (NAME steht für einen Namen den du dir aussuchst)_
 
 ***
 
 ### [Land_Erweitern](#Land_Erweitern)
 
-Willst du dein Land erweitern, gebe am besten: `/lands view` ein, um dir deine Landesgrenzen anzuzeigen.
+Willst du dein Land erweitern, gebe am besten: **`/lands view`** ein, um dir deine Landesgrenzen anzuzeigen.
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands05.jpg)
 
-Benutze nun den Befehl: `/lands claim` , du wirst feststellen das du nicht genügend Kekse (Geld) hast.
+Benutze nun den Befehl: **`/lands claim`** , du wirst feststellen das du nicht genügend Kekse (Geld) hast.
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands06.jpg)
 
-Du musst zuerst Kekse in die Landesbank einzahlen mit `/lands deposit BETRAG` (dies geht jedoch nur auf deinem zuvor erstelltem Land).
+Du musst zuerst Kekse in die Landesbank einzahlen mit **`/lands deposit BETRAG`** (dies geht jedoch nur auf deinem zuvor erstelltem Land).
 
-Solltest du dies gemacht haben kannst du jetzt zu der freien Stelle gehen und `/lands claim` nutzen.
+Solltest du dies gemacht haben kannst du jetzt zu der freien Stelle gehen und **`/lands claim`** nutzen.
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands07.jpg)
 
