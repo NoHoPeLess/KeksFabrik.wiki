@@ -44,6 +44,6 @@ Jetzt kannst du eine Truhe auf den Zaun Setzen.
 
 ![Eigenes Postfach](https://keks-fabrik.net/img/wiki/postfach04.jpg)
 
-Gucke nun zur Truhe und gebe den Befehl **/mailme mailbox set** ein.
+Gucke nun zur Truhe und gebe den Befehl **`/mailme mailbox set`** ein.
 
 Du besitzt jetzt ein eigenes Visuelles Postfach :) natürlich kannst du auch alles über die [Befehle](#Befehle) Lösen.
