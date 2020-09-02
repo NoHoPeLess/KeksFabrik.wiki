@@ -26,7 +26,7 @@ Ihr könnt den Befehl **`/mail`** sowie **`/mailme`** Benutzen.
 
 **`/mailme send`** - Versendet Mails
 
-**`/mailme tex`t** - Versendet Mails in Textform
+**`/mailme text`** - Versendet Mails in Textform
 
 **`/mailme mailbox <set/remove>`** - Setzt eine Mailbox [Postfach_Tutorial](#Postfach_Tutorial)
 
