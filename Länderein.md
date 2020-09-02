@@ -55,3 +55,21 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 ### [Land_Erstellen](#Land_Erstellen)
 
 Wie erstelle ich mir mein eigenes Land?
+
+Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser bist du am Anfang).
+
+Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl `/lands wild` (du wirst zufällig Teleportiert).
+
+![Lands](https://keks-fabrik.net/img/wiki/lands02.jpg)
+
+Solltest du einen geeigneten Baugrund gefunden habe benutze `/lands create`
+
+(alternativ kannst du auch einen Namen vergeben für dein Land mit: `/lands create NAME`, wir haben in diesem Fall den Namen "**Test**" genommen)
+
+![Lands](https://keks-fabrik.net/img/wiki/lands03.jpg)
+
+Im Chat wird dir nochmals folgendes mitgeteilt: (Der erste Chunk kostet nichts, jedoch die Land Erstellung kostet 500 Kekse)
+
+![Lands](https://keks-fabrik.net/img/wiki/lands04.jpg)
+
+Jetzt kannst du schon Bauen auf deinem Land. Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
