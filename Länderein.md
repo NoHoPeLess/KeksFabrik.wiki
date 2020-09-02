@@ -75,3 +75,5 @@ Im Chat wird dir nochmals folgendes mitgeteilt: (Der erste Chunk kostet nichts, 
 Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land. 
 
 Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
+
+_TIPP: Erstelle dir trotzdem ein Heimpunkt mit /sethome NAME (NAME steht für einen Namen den du dir aussuchst)_
