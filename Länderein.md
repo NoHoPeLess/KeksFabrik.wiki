@@ -17,36 +17,36 @@ Das Land kannst du dir Individuell gestallten (Alle Landes Einstellungen sind in
 
 ### [Befehle](#Befehle)
 
-Ihr könnt den Befehl **/land** sowie **/lands** Benutzen.
+Ihr könnt den Befehl **`/land`** sowie **`/lands`** Benutzen.
 
 Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
-**/lands help** - Hilfeseite für Lands
+**`/lands help`** - Hilfeseite für Lands
 
-**/lands** - Öffnet das Lands Menü
+**`/lands`** - Öffnet das Lands Menü
 
-**/lands create <NAME>** - Erstellt ein Land mit dem gewählten Namen
+**`/lands create <NAME>`** - Erstellt ein Land mit dem gewählten Namen
 
-**/lands claim** - Kauft einen weiteren Chunk (16x16) für das Land
+**`/lands claim`** - Kauft einen weiteren Chunk (16x16) für das Land
 
-**/lands withdraw <BETRAG>** - Hebt Geld von der Landesbank ab
+**`/lands withdraw <BETRAG>`** - Hebt Geld von der Landesbank ab
 
-**/lands deposit <BETRAG>** - Zahlt Geld in die Landesbank ein um zB. weitere Chunks zu Kaufen
+**`/lands deposit <BETRAG>`** - Zahlt Geld in die Landesbank ein um zB. weitere Chunks zu Kaufen
 
-**/lands balance** - Zeigt dir das verfügbare Geld der Landesbank an
+**`/lands balance`** - Zeigt dir das verfügbare Geld der Landesbank an
 
-**/lands info <LAND>** - Infos über das Land indem du stehst oder das Land was du per Name gewählt hast
+**`/lands info <LAND>`** - Infos über das Land indem du stehst oder das Land was du per Name gewählt hast
 
-**/lands map** - Eine Landkarte der Lands
+**`/lands map`** - Eine Landkarte der Lands
 
-**/lands view** - Zeigt dir die Landesgrenzen eines Landes an
+**`/lands view`** - Zeigt dir die Landesgrenzen eines Landes an
 
-**/lands rename <NAME>** - Ändere dein Landes Name
+**`/lands rename <NAME>`** - Ändere dein Landes Name
 
-**/lands setspawn** - Setzt den Spawnpunkt deines Landes an deiner Position
+**`/lands setspawn`** - Setzt den Spawnpunkt deines Landes an deiner Position
 
-**/lands spawn** - Teleportiert dich zu deinem Land
+**`/lands spawn`** - Teleportiert dich zu deinem Land
 
-**/lands top** - Top Liste der Länderein
+**`/lands top`** - Top Liste der Länderein
 
-**/lands wild** - Zufällige Teleportation innerhalb der Welt Balaya
+**`/lands wild`** - Zufällige Teleportation innerhalb der Welt Balaya
