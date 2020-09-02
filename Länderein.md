@@ -72,4 +72,6 @@ Im Chat wird dir nochmals folgendes mitgeteilt: (Der erste Chunk kostet nichts, 
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands04.jpg)
 
-Jetzt kannst du schon Bauen auf deinem Land. Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
+Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land. 
+
+Du kommst jederzeit zu deinem Land zurück mit dem Befehl `/lands spawn`.
