@@ -1,4 +1,7 @@
 # Keks-Fabrik Wiki
+
+[**Startseite**](https://github.com/NoHoPeLess/KeksFabrik/wiki/Startseite)
+
 **Allgemein**
 * Ränge
 
