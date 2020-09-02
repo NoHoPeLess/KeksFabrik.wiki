@@ -85,7 +85,7 @@ _TIPP: Erstelle dir trotzdem ein Heimpunkt mit /sethome NAME (NAME steht für ei
 
 ### [Land_Erweitern](#Land_Erweitern)
 
-Willst du dein Land erweitern gebe am besten `/lands view` zuerst ein um dir deine Landesgrenzen anzuzeigen.
+Willst du dein Land erweitern, gebe am besten: `/lands view` ein, um dir deine Landesgrenzen anzuzeigen.
 
 ![Lands](https://keks-fabrik.net/img/wiki/lands05.jpg)
 
