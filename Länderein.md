@@ -5,6 +5,7 @@
 * [Land_Erstellen](#Land_Erstellen)
 * [Land_Erweitern](#Land_Erweitern)
 * [Spieler_Hinzufügen](#Spieler_Hinzufügen)
+* [Einstellungen](#Einstellungen)
 
 Auf der Keks-Fabrik (Survival) kannst du dir dein eigenes Stückchen Land erschließen.
 
@@ -102,3 +103,15 @@ Du hast dein Land erfolgreich erweitert.
 
 * Jeder weitere Chunk kostet 100% mehr (es verdoppelt sich)
 * Alle Ränge können weniger und mehr Chunks beanspruchen, mehr dazu bei den Rängen
+
+***
+
+### [Spieler_Hinzufügen](#Spieler_Hinzufügen)
+
+Folgt...
+
+***
+
+### [Einstellungen](#Einstellungen)
+
+Folgt...
