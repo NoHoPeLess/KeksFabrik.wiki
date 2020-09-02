@@ -16,19 +16,19 @@ Ich versuche euch hier zu Erklären wie man dies am besten machen kann.
 
 ### [Befehle](#Befehle)
 
-Ihr könnt den Befehl **/mail** sowie **/mailme** Benutzen.
+Ihr könnt den Befehl **`/mail`** sowie **`/mailme`** Benutzen.
 
-**/mailme help** - Hilfeseite für Mails
+**`/mailme help`** - Hilfeseite für Mails
 
-**/mailme notify** - Schaltet Benachrichtigungen ein/aus
+**`/mailme notify`** - Schaltet Benachrichtigungen ein/aus
 
-**/mailme read** - Liest Mails
+**`/mailme read`** - Liest Mails
 
-**/mailme send** - Versendet Mails
+**`/mailme send`** - Versendet Mails
 
-**/mailme text** - Versendet Mails in Textform
+**`/mailme tex`t** - Versendet Mails in Textform
 
-**/mailme mailbox <set/remove>** - Setzt eine Mailbox [Postfach_Tutorial](#Postfach_Tutorial)
+**`/mailme mailbox <set/remove>`** - Setzt eine Mailbox [Postfach_Tutorial](#Postfach_Tutorial)
 
 ![Eigenes Postfach](https://keks-fabrik.net/img/wiki/postfach02.jpg)
 
