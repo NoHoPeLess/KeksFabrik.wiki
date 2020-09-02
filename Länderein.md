@@ -2,7 +2,6 @@
 
 * [Inhalt](#Inhalt)
 * [Befehle](#Befehle)
-* [Infos](#Infos)
 * [Land_Erstellen](#Land_Erstellen)
 * [Land_Erweitern](#Land_Erweitern)
 * [Spieler_Hinzufügen](#Spieler_Hinzufügen)
@@ -50,3 +49,9 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 **`/lands top`** - Top Liste der Länderein
 
 **`/lands wild`** - Zufällige Teleportation innerhalb der Welt Balaya
+
+***
+
+### [Land_Erstellen](#Land_Erstellen)
+
+Wie erstelle ich mir mein eigenes Land?
