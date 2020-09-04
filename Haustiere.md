@@ -265,3 +265,7 @@ _Halte dazu ein z.B. Schwert in der Hand, Sneake (Bücke) dich und mache Rechts-
 * Wie kann ich ein Item von meinem Haustier wieder entfernen?
 
 _Benutze eine Schere mit Sneaken + Rechts-Klick auf deinem Haustier._
+
+* Wie kann ich mein Haustier Stehen lassen am selben Fleck?
+
+_Mit Sneaken + Rechts-Klick auf deinem Haustier oder dem Befehl **`/petstop`**_
