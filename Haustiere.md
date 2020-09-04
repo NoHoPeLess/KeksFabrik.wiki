@@ -260,6 +260,8 @@ Gerne kann ich euch alle hier auflisten, werde ich wahrscheinlich beizeiten mach
 
 * Wie kann ich meinem Haustier ein Item z.B. Schwert in die Hand geben?
 
-Halte dazu ein z.B. Schwert in der Hand, Sneake (Bücke) dich und mache Rechts-Klick auf dein Haustier (nicht alle Items funktionieren, ihr müsst etwas rumprobieren).
+_Halte dazu ein z.B. Schwert in der Hand, Sneake (Bücke) dich und mache Rechts-Klick auf dein Haustier (nicht alle Items funktionieren, ihr müsst etwas rumprobieren)._
 
-Ich wünsche euch jedenfalls erstmal Spaß mit den Haustieren.
+* Wie kann ich ein Item von meinem Haustier wieder entfernen?
+
+_Benutze eine Schere mit Sneaken + Rechts-Klick auf deinem Haustier._
