@@ -273,7 +273,7 @@ _Mit Sneaken + Rechts-Klick auf deinem Haustier oder dem Befehl **`/petstop`**_
 
 * **Wie kann ich mein Haustier Reiten?**
 
-_Benutze eine Leine und benutze Rechts-Klick auf dein Haustier (nicht alle Fertigkeitsbäume unterstützen dies)._
+_Benutze eine Leine und mit Rechts-Klick auf dein Haustier (nicht alle Fertigkeitsbäume unterstützen dies)._
 
 * **Wie kann ich mein Haustier Kontrollieren?**
 
