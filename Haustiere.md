@@ -38,7 +38,7 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 **`/petstore`** - Lagert ein Haustier ein
 
-**`/petswitch`** - Wechselt zwischen den eingelagerten Haustieren
+**`/petswitch`** - Wechselt zwischen den eingelagerten Haustieren und zeigt Infos sollten diese eingelagert sein
 
 **`/petskill`** - Zeigt dir die Fertigkeiten deines Haustieres an
 
