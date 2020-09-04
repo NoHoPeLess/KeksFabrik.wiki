@@ -112,11 +112,11 @@ _Kann keine Fertigkeitsbäume besitzen_
 * Helfer (Hilft wo er kann)
 * Stampfer (Gut gegen mehrere Gegner)
 
-### Stammi:
+### Stammi (diese Haustiere sind **reitbar**):
 
-* BlazeHunter
-* Meuchler
-* Tank
+* BlazeHunter (Ein etwas besserer Fernkämpfer)
+* Meuchler (Extrem starker Nahkämpfer)
+* Tank (Hält extrem viel aus)
 
 (+ Alle Fertigkeitsbäume vom Bewohner)
 
