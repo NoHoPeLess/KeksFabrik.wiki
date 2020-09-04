@@ -258,14 +258,14 @@ Gerne kann ich euch alle hier auflisten, werde ich wahrscheinlich beizeiten mach
 
 ### [FAQ](#FAQ)
 
-* Wie kann ich meinem Haustier ein Item z.B. Schwert in die Hand geben?
+* **Wie kann ich meinem Haustier ein Item z.B. Schwert in die Hand geben?**
 
 _Halte dazu ein z.B. Schwert in der Hand, Sneake (Bücke) dich und mache Rechts-Klick auf dein Haustier (nicht alle Items funktionieren, ihr müsst etwas rumprobieren)._
 
-* Wie kann ich ein Item von meinem Haustier wieder entfernen?
+* **Wie kann ich ein Item von meinem Haustier wieder entfernen?**
 
 _Benutze eine Schere mit Sneaken + Rechts-Klick auf deinem Haustier._
 
-* Wie kann ich mein Haustier Stehen lassen am selben Fleck?
+* **Wie kann ich mein Haustier Stehen lassen am selben Fleck?**
 
 _Mit Sneaken + Rechts-Klick auf deinem Haustier oder dem Befehl **`/petstop`**_
