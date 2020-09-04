@@ -124,6 +124,8 @@ Mit den verschiedenen Fertigkeitsbäume erhält dein Haustier einzigartige Ferti
 
 Du musst dein Haustier Leveln indem es Kämpft um immer weiter voran zu kommen.
 
+***
+
 ### [FertigkeitenDetails](#FertigkeitenDetails)
 
 Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten:
