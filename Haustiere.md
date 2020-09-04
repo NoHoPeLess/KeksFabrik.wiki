@@ -211,6 +211,7 @@ Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten: **`/pcst`**
 * **Level 05** - Fernkampfschaden +10 alle 20x50ms Pfeil + Großer Feuerball
 * **Level 40** - Heilung +5 alle 60 Sek.
 * **Level 40** - Gegner vergiften +25% Chance für 10 Sek.
+* **Level 60** - Reitbar
 * **Level 80** - Blitz auf Gegner +20% Chance +15 Schaden
 * **Level 100** - Kontrollierbar mit Leine
 
