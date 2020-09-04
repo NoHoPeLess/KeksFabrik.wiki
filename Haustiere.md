@@ -270,3 +270,11 @@ _Benutze eine Schere mit Sneaken + Rechts-Klick auf deinem Haustier._
 * **Wie kann ich mein Haustier Stehen lassen am selben Fleck?**
 
 _Mit Sneaken + Rechts-Klick auf deinem Haustier oder dem Befehl **`/petstop`**_
+
+* **Wie kann ich mein Haustier Reiten?**
+
+_Benutze eine Leine und mache Rechts-Klick auf dein Haustier (nicht alle Fertigkeitsbäume unterstützen dies)._
+
+* **Wie kann ich mein Haustier Kontrollieren?**
+
+_Mit der Leine, klicke per Rechts-Klick mit dieser irgendwo auf der Gegend, dein Haustier wird versuchen dorthin zu gelangen._
