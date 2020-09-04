@@ -128,7 +128,7 @@ Du musst dein Haustier Leveln indem es Kämpft um immer weiter voran zu kommen.
 
 ### [FertigkeitenDetails](#FertigkeitenDetails)
 
-Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten:
+Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten: **`/pcst`**
 
 (Fertigkeiten werden immer addiert, zB. +1 Schaden und +2 Schaden ergibt gesamt = +3 Schaden usw.)
 
