@@ -19,7 +19,7 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ### [Geschichte](#Geschichte)
 
-Es fing alles an mit BalayaCraft ca.2006 einem Projekt von mir selbst und der niccytron, immer mit dem Ziel mit der Community, für die Community.
+Es fing alles an mit BalayaCraft ca.2006 einem Projekt von mir selbst und der **niccytron**, immer mit dem Ziel mit der Community, für die Community. Mit dem Gedanken jeder ist gleich :)
 
 BalayaCraft lief ca. 5 Jahre relativ gut, es gab höhen und tiefen. 
 
