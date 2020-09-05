@@ -284,3 +284,11 @@ _Benutze eine Leine und mit Rechts-Klick auf dein Haustier (nicht alle Fertigkei
 * **Wie kann ich mein Haustier Kontrollieren?**
 
 _Mit der Leine, klicke per Rechts-Klick mit dieser irgendwo auf der Gegend, dein Haustier wird versuchen dorthin zu gelangen (nicht alle Fertigkeitsbäume unterstützen dies)._
+
+* **Wie kann ich mein Haustier einlagern?**
+
+_Benutze **`/petstore`** damit wird dein Haustier eingelagert, je nach Rang kannst du unterschiedlich viele Haustiere einlagern._
+
+* **Wie hole ich mein eingelagertes Haustier wieder?**
+
+_Mit dem Befehl **`/petswitch`** , du gelangst zu einer Auswahl deiner Haustiere, dort kannst du dir sie wiederholen._
