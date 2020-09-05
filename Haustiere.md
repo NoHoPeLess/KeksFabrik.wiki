@@ -212,7 +212,7 @@ Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten: **`/pcst`**
 * **Level 10** - Gegner in Brand Setzen +25% Chance für 10 Sek.
 * **Level 10** - +5 Leben
 * **Level 10** - Gegner Zurückschlagen +50% Chance
-* **Level 05** - Fernkampfschaden +10 alle 20x50ms Pfeil + Großer Feuerball
+* **Level 20** - Fernkampfschaden +10 alle 20x50ms Pfeil + Großer Feuerball
 * **Level 40** - Heilung +5 alle 60 Sek.
 * **Level 40** - Gegner vergiften +25% Chance für 10 Sek.
 * **Level 60** - Reitbar +15 Geschwindigkeit 2,5 Blöcke + Fly
@@ -230,8 +230,8 @@ Ich versuche hier aufzulisten was die Fertigkeitsbäume beinhalten: **`/pcst`**
 * **Level 20** - +15 Leben
 * **Level 20** - Gegner vergiften +20% Chance für 15 Sek.
 * **Level 40** - Heilung +1 alle 60 Sek.
-* **Level 10** - Nahkampfstacheln +25 Chance 25% Reflektion
-* **Level 20** - +20 Leben
+* **Level 40** - Nahkampfstacheln +25 Chance 25% Reflektion
+* **Level 40** - +20 Leben
 * **Level 60** - Rucksack +9 Plätze
 * **Level 60** - Mobiles Leuchtfeuer +5 Blöcke +60 Sek. +3 wählbare Buffs
 * **Level 80** - Reitbar +20 Geschwindigkeit 5 Blöcke + Fly
