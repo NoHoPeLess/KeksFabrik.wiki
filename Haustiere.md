@@ -248,6 +248,8 @@ Euer Haustier bekommt mit der Zeit Hunger...
 
 Die verschiedenen Nahrungen findet ihr am besten hier: [Klicke mich](https://wiki.mypet-plugin.de/default-settings/pet-config)
 
+Solltest du dein Haustier nicht füttern, so greift es keine Gegner mehr an und erhält keine Erfahrung mehr.
+
 Für die derzeit neuen Haustiere aus dem Nether:
 
 * Piglin Barbar = **Goldklumpen**
