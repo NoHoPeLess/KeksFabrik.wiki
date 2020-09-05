@@ -11,6 +11,8 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 ***
 
 * [Geschichte](#Geschichte)
+* [Hardware](#Hardware)
+* [Plugins](#Plugins)
 * [Sonstiges](#Sonstiges)
 
 ***
@@ -38,6 +40,22 @@ Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur au
 Ich hoffe ihr habt Spaß beim Server Netzwerk "Keks-Fabrik". Freue mich auf viele gemeinsame Stunden mit euch.
 
 Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
+
+***
+
+### [Hardware](#Hardware)
+
+Die Keks-Fabrik wird von Contabo gehostet mit einem VPS
+
+Folgt noch...
+
+***
+
+### [Plugins](#Plugins)
+
+Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
+
+Ich kann diese gerne hier auflisten sollte dies gewünscht werden.
 
 ***
 
