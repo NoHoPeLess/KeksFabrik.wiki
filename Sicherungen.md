@@ -1,1 +1,84 @@
-möp
+### [Inhalt](#Inhalt)
+
+* [Inhalt](#Inhalt)
+* [Befehle](#Befehle)
+* [Sicherung_Erstellen](#Sicherung_Erstellen)
+* [Sicherung_Entfernen](#Sicherung_Entfernen)
+* [Vertrauen/Misstrauen](#Vertrauen/Misstrauen)
+
+Auf der Keks-Fabrik (Survival) werden alle deine Truhen, Türen, Öfen usw. automatisch auf dich gesichert.
+
+![Sicherung](https://keks-fabrik.net/img/wiki/sicherung01.jpg)
+
+***
+
+### [Befehle](#Befehle)
+
+Ihr könnt den Befehl **`/sicherung`** sowie **`/chestprotect`** Benutzen.
+
+Hier Liste ich euch die wichtigsten Befehle im Überblick:
+
+**`/sicherung help`** - Hilfeseite für Sicherungen
+
+**`/sicherungen`** - Öffnet das Sicherungs Menü
+
+**`/sicherung exit`** - Verlässt einen Sicherungsmodus
+
+**`/sicherung view`** - Visualisiert deine Sicherungen
+
+***
+
+### [Sicherung_Erstellen](#Sicherung_Erstellen)
+
+Eine Sicherung erstellst du immer automatisch indem du z.B. eine Truhe platzierst.
+
+**Sicherbar sind derzeit:**
+
+* Truhe
+* Fass
+* Ofen
+* Schmelzofen
+* Räucherofen
+* Alle Türen
+* Lesepult
+* Rüstungsständer
+* Kuh
+* Schaf
+* Schwein
+* Huhn
+
+Für die Ränge haben wir verschiedene Limitierungen.
+
+Es ist fast alles über das Menü regelbar **`/sicherung`**.
+
+**Gast:**
+* 100 Sicherungen max.
+2 Mitglieder max.
+
+**Bewohner:**
+* 200 Sicherungen max.
+* 4 Mitglieder max.
+
+**Stammi:**
+* 400Sicherungen max.
+* 6 Mitglieder max.
+
+***
+
+### [Sicherung_Entfernen](#Sicherung_Entfernen)
+
+Am einfachsten ist dies wenn du direkt davor stehst (z.B. Truhe) und diese zerstörst.
+
+Anders geht es auch über das Menü, benutze /sicherung.
+
+![Sicherung](https://keks-fabrik.net/img/wiki/sicherung02.jpg)
+
+![Sicherung](https://keks-fabrik.net/img/wiki/sicherung03.jpg)
+
+![Sicherung](https://keks-fabrik.net/img/wiki/sicherung04.jpg)
+
+Wie du siehst, kannst du diese auch über das Menü entfernen (beachte jedoch, über das Menü wird die Sicherung nur entfernt nicht aber zerstört).
+
+***
+
+### [Vertrauen/Misstrauen](#Vertrauen/Misstrauen)
