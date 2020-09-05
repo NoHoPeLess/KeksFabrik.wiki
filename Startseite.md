@@ -1,4 +1,4 @@
-Willkommen zur Keks-Fabrik Wiki Seite.
+Willkommen zur **Keks-Fabrik Wiki Seite**.
 
 Hier werden alle relevanten Themen zum Netzwerk möglichst genau erklärt.
 
