@@ -45,7 +45,7 @@ Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https
 
 ### [Hardware](#Hardware)
 
-Die Keks-Fabrik wird von Contabo gehostet mit einem VPS
+Die Keks-Fabrik wird von Contabo gehostet mit einem VPS. Emuliert wird ein Proxy mit 5 Servern.
 
 Folgt noch...
 
