@@ -4,7 +4,7 @@
 * [Befehle](#Befehle)
 * [Sicherung_Erstellen](#Sicherung_Erstellen)
 * [Sicherung_Entfernen](#Sicherung_Entfernen)
-* [Vertrauen_Misstrauen](#Vertrauen/Misstrauen)
+* [Vertrauen_Misstrauen](#Vertrauen_Misstrauen)
 
 Auf der Keks-Fabrik (Survival) werden alle deine Truhen, Türen, Öfen usw. automatisch auf dich gesichert.
 
@@ -81,4 +81,4 @@ Wie du siehst, kannst du diese auch über das Menü entfernen (beachte jedoch, �
 
 ***
 
-### [Vertrauen_Misstrauen](#Vertrauen/Misstrauen)
+### [Vertrauen_Misstrauen](#Vertrauen_Misstrauen)
