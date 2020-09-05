@@ -33,7 +33,7 @@ Nun nach insgesamt erneuten 5 Jahren ist er nun als Alpha online. Das Netzwerk i
 
 Es ist mein Hobby geworden und ich liebe es, daran rum zuwerkeln. Leider habe ich aufgrund meiner Arbeit (deswegen auch die lange Zeit der Entwicklung) immer nur wenig Zeit dafür.
 
-Es wird für immer kostenlos bleiben für euch, immer gerecht sein (Derzeit belaufen sich die Kosten für alles auf rund 60 Euro im Monat). 
+Es wird für immer kostenlos bleiben für euch, immer gerecht sein (Derzeit belaufen sich die Kosten für alles auf rund 70 Euro im Monat). 
 
 Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur ausgewählt werden kann sollte mir und niccy alles passen (ja die niccy ist trozdem der große Boss).
 
