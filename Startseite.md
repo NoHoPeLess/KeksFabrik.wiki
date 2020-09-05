@@ -10,10 +10,31 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ***
 
-Ich versuche gerade erstmal diese Seite zu Verstehen um das Wiki zu Erstellen.
+* [Geschichte](#Geschichte)
+* [Sonstiges](#Sonstiges)
 
-Bitte habt Geduld...
+***
 
-(Derzeit ist dieses Wiki absolut in der Testphase + Bilder usw.)
+### [Geschichte](#Geschichte)
+
+Es fing alles an mit BalayaCraft ca.2006 einem Projekt von mir selbst und der niccytron, immer mit dem Ziel mit der Community, für die Community.
+
+BalayaCraft lief ca. 5 Jahre relativ gut, es gab höhen und tiefen. 2011 wurde BalayaCraft geschlossen, es gab verschiedene Auseinandersetzungen mit Teammitglieder, die Spielerzahl ist rapide gefallen (max. 1 Spieler am Tag | für enormes Geld). Es wurde beschlossen das Projekt aufzugeben.
+
+Vor 4 Jahren 2015 beschloss ich das Projekt wieder neu anzufangen unter noch dem alten Konzept. Nach mehreren Wochen/Monaten beschloss ich erneut das Projekt komplett anders zu gestalten. Ich wollte weg vom Bezahl System, weg vom Zwang. Einfach ein Server der nach Möglichkeit jedem gefällt.
+
+Nach erneuten 4 Jahren "Einzelarbeit" (bis auf Wuppi, der die Entwicklung enorm voran getrieben hat) fühlte ich langsam das der Server bereit wäre für die erste **Alpha**. Nun nach insgesamt erneuten 5 Jahren ist er nun als Alpha online. Das Netzwerk ist für jeden frei zugänglich und absolut kostenfrei (alle Kosten übernehme ich, Server, Homepage, Zertifikate usw.) (ein Dank geht noch an SuperDoesi, Admin bei uns für seine enorme Spende).
+
+Es ist mein Hobby geworden und ich liebe es, daran rum zuwerkeln. Leider habe ich aufgrund meiner Arbeit (deswegen auch die lange Zeit der Entwicklung) immer nur wenig Zeit dafür.
+
+Es wird für immer kostenlos bleiben für euch, immer gerecht sein. Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur ausgewählt werden kann sollte mir und niccy alles passen (ja die niccy ist trozdem der große Boss).
+
+Ich hoffe ihr habt Spaß beim Server Netzwerk "Keks-Fabrik". Freue mich auf viele gemeinsame Stunden mit euch.
 
 Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
+
+***
+
+### [Sonstiges](#Sonstiges)
+
+Folgt noch...
