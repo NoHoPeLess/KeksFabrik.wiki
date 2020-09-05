@@ -61,9 +61,13 @@ _Kann keine Haustiere Besitzen_
 
 ### Bewohner:
 
+Kann gesamt **3** Haustiere haben mit Einlagerung **`/petstore`**.
+
 Fledermaus, Blaze, Höhlenspinne, Huhn, Kuh, Creeper, Esel, Großer Wächter, Enderman, Endermite, Wächter, Pferd, Hoglin, Piglin, Zombiefiezierter Piglin, Piglin Barbar, Zoglin, Schreiter
 
 ### Stammi:
+
+Kann gesamt **6** Haustiere haben mit Einlagerung **`/petstore`**.
 
 Wüstenzombie, Magier, Eisen Golem, Lama, Magma Cube, Pilzkuh, Maultier, Ozelot, Papagei, Schwein, Eisbär, Hase, Biene
 
