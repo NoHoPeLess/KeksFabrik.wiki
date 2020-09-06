@@ -53,7 +53,7 @@ Es ist fast alles über das Menü regelbar **`/sicherung`**.
 
 **Gast:**
 * 100 Sicherungen max.
-2 Mitglieder max.
+* 2 Mitglieder max.
 
 **Bewohner:**
 * 200 Sicherungen max.
