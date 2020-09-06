@@ -47,7 +47,7 @@ Eine Sicherung erstellst du immer automatisch indem du z.B. eine Truhe platziers
 * Schwein
 * Huhn
 
-Für die Ränge haben wir verschiedene Limitierungen.
+Für die Ränge haben wir verschiedene Limitierungen **`/zeit`**.
 
 Es ist fast alles über das Menü regelbar **`/sicherung`**.
 
