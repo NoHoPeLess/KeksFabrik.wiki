@@ -12,6 +12,7 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 * [Geschichte](#Geschichte)
 * [Hardware](#Hardware)
+* [Kosten](#Kosten)
 * [Plugins](#Plugins)
 * [Sonstiges](#Sonstiges)
 
@@ -47,7 +48,23 @@ Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https
 
 Die Keks-Fabrik wird von Contabo gehostet mit einem VPS. Emuliert wird ein Proxy mit 5 Servern.
 
-Folgt noch...
+- **CPU**: AMD EPYC™ 7282
+- **RAM**: 60 GB RAM
+- **HDD**: 1,6 GB SSD
+- **LAN**: 1 Gbit/s-Port
+
+***
+
+### [Kosten](#Kosten)
+
+* Contabo VPS XL SSD -  26,99 EUR / Monat
+* Nitrado Webhosting - 01,99 EUR / Monat (Kesk-Fabrik)
+* Erhaltungskosten - 39,99 EUR / Monat
+* Zertifikate - 00,00 EUR / Monat (CloudFlare,Let's Encrypt)
+* Privat Webhosting - 00,00 EUR / Monat (Balayacraft)
+* Domain Keks-Fabrik.net - 15,99 EUR / Jahr
+* Domain Balayacraft.de - 06,99 EUR / Jahr
+* Eigenleistung - Vermutlich unbezahlbar
 
 ***
 
