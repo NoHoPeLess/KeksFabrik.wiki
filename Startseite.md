@@ -46,7 +46,9 @@ Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https
 
 ### [Hardware](#Hardware)
 
-Die Keks-Fabrik wird von Contabo gehostet mit einem VPS. Emuliert wird ein Proxy mit 5 Servern.
+Die Keks-Fabrik wird von Contabo gehostet mit einem VPS.
+
+Emuliert wird ein Proxy mit 5 Servern.
 
 - **CPU**: AMD EPYC™ 7282
 - **RAM**: 60 GB RAM
