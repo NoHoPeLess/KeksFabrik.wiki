@@ -40,7 +40,7 @@ Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur au
 
 Ich hoffe ihr habt Spaß beim Server Netzwerk "Keks-Fabrik". Freue mich auf viele gemeinsame Stunden mit euch.
 
-Solltet ihr Ideen haben oä. schreibt mir bitte hier: [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
+Solltet ihr Ideen haben oä. haben, schreibt mir bitte hier: [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
 
 ***
 
