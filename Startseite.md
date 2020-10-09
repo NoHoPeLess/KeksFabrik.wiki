@@ -36,7 +36,7 @@ Es ist mein Hobby geworden und ich liebe es, daran rum zuwerkeln. Leider habe ic
 
 Es wird für immer kostenlos bleiben für euch, immer gerecht sein (Derzeit belaufen sich die Kosten für alles auf rund 70 Euro im Monat). 
 
-Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur ausgewählt werden kann sollte mir SuperDoesi und niccy alles passen (ja die niccy ist trozdem der große Boss).
+Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur ausgewählt werden kann sollte mir (NoHo), SuperDoesi und niccy alles passen (ja die niccy ist trozdem der große Boss).
 
 Ich hoffe ihr habt Spaß beim Server Netzwerk "Keks-Fabrik". Freue mich auf viele gemeinsame Stunden mit euch.
 
