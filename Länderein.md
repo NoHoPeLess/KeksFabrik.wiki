@@ -108,8 +108,7 @@ Du hast dein Land erfolgreich erweitert.
 
 ### [Spieler_Hinzufügen](#Spieler_Hinzufügen)
 
-Folgt...
-
+/lands trust <Name> Lädt die Person auf euer Grundstück ein zur Mitarbeit
 ***
 
 ### [Einstellungen](#Einstellungen)
