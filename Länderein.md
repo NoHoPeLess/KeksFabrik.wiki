@@ -101,14 +101,15 @@ Solltest du dies gemacht haben kannst du jetzt zu der freien Stelle gehen und **
 
 Du hast dein Land erfolgreich erweitert.
 
-* Jeder weitere Chunk kostet 100% mehr (es verdoppelt sich)
+* Jeder weitere Chunk kostet 60% mehr
 * Alle Ränge können weniger und mehr Chunks beanspruchen, mehr dazu bei den Rängen
 
 ***
 
 ### [Spieler_Hinzufügen](#Spieler_Hinzufügen)
 
-**`/lands trust <NAME>`** - Lädt die Person auf euer Grundstück ein zur Mitarbeit
+**`/lands trust <NAME>`** - Lädt die Person auf euer Grundstück ein zur Mitarbeit.
+**`/lands untrust <NAME>`** - Löscht die Person aus euerem Grundstück.
 ***
 
 ### [Einstellungen](#Einstellungen)
