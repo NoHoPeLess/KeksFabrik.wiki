@@ -109,7 +109,9 @@ Du hast dein Land erfolgreich erweitert.
 ### [Spieler_Hinzufügen](#Spieler_Hinzufügen)
 
 **`/lands trust <NAME>`** - Lädt die Person auf euer Grundstück ein zur Mitarbeit.
+
 **`/lands untrust <NAME>`** - Löscht die Person aus euerem Grundstück.
+
 ***
 
 ### [Einstellungen](#Einstellungen)
