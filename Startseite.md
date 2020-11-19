@@ -1,6 +1,6 @@
 Willkommen zur **Keks-Fabrik Wiki Seite**.
 
-![](https://keks-fabrik.net/img/wiki/logo600.png)
+![](https://keks-fabrik.net/img/wiki/logo.png)
 
 Hier werden alle relevanten Themen zum Netzwerk möglichst genau erklärt.
 
