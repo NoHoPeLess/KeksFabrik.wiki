@@ -1,5 +1,7 @@
 Willkommen zur **Keks-Fabrik Wiki Seite**.
 
+![](https://keks-fabrik.net/img/wiki/logo600.jpg)
+
 Hier werden alle relevanten Themen zum Netzwerk möglichst genau erklärt.
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
