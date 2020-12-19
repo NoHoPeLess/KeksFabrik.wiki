@@ -79,41 +79,8 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
 
 Spawn(Hub)-Server: (39)
-* AntiAura (Gekauft)
-* AntiVoidPlus
-* BC Playtime (Eigenes)
-* BossShopPro (Gekauft)
-* BungeeTabListPlus
-* ChatControl (Gekauft)
-* Command4Bungee
-* DisableStartupFirewall (Eigenes)
-* EssentialsX
-* FeatherBoard (Gekauft)
-* GuiShopManager
-* HeadDatabase (Gekauft)
-* HolographicDisplays
-* JetsAntiAFKPro (Gekauft)
-* LuckPerms
-* MaSuiteCore, MaSuiteHomes, MaSuitePortals, MaSuiteTeleports, MaSuiteWarps
-* Multiverse-Core
-* MVdWPlaceholderAPI
-* PlaceholderAPI
-* PluginHiderPlus (Gekauft)
-* PremiumVanish (Gekauft)
-* ProtocoLib
-* SendRewardCommand (Eigenes)
-* ServerSelectorX (Gekauft)
-* ServerSigns
-* Silenttell (Eigenes)
-* SSX-Connector (Gekauft)
-* TitleManager
-* UltraCustomizer (Gekauft)
-* Vault
-* VotingPlugin (Gekauft)
-* WorldBorder
-* WorldEdit
-* WorldGuard
-* XConommy
+
+![](https://keks-fabrik.net/img/wiki/spawnplug.jpg)
 
 ***
 
