@@ -86,6 +86,14 @@ Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und f
 
 ![](https://keks-fabrik.net/img/wiki/survivalplug.jpg)
 
+**SkyBlock: (46)**
+
+![](https://keks-fabrik.net/img/wiki/skyblockplug.jpg)
+
+**JumpAndRun: (42)**
+
+![](https://keks-fabrik.net/img/wiki/jumpplug.jpg)
+
 ***
 
 ### [Sonstiges](#Sonstiges)
