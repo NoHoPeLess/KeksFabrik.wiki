@@ -78,9 +78,13 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 
 Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
 
-Spawn(Hub)-Server: (39)
+**Spawn(Hub)-Server: (39)**
 
 ![](https://keks-fabrik.net/img/wiki/spawnplug.jpg)
+
+**Survival-Server: (59)**
+
+![](https://keks-fabrik.net/img/wiki/survivalplug.jpg)
 
 ***
 
