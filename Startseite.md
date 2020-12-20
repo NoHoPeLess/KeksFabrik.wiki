@@ -78,7 +78,9 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 
 Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
 
-Hier könnt ihr Einsehen welche Plugins wir benutzen für mehr Transparenz. Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
+Hier könnt ihr Einsehen welche Plugins wir benutzen für mehr Transparenz.
+
+Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
 
 **Spawn(Hub)-Server: (39)**
 
