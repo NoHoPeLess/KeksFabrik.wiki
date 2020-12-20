@@ -3,7 +3,7 @@
 [**Startseite**](https://github.com/NoHoPeLess/KeksFabrik/wiki/Startseite)
 
 **Allgemein**
-* Ränge
+* [Ränge](https://github.com/NoHoPeLess/KeksFabrik/wiki/Ränge)
 
 **Survival Server**
 * [Länderein](https://github.com/NoHoPeLess/KeksFabrik/wiki/Länderein)
