@@ -86,7 +86,7 @@ Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
 
 ![](https://keks-fabrik.net/img/wiki/spawnplug.jpg)
 
-**Survival-Server: (59)**
+**Survival-Server: (59)** (Derzeit sind 3 Plugins mehr aufgrund des Winter Events)
 
 ![](https://keks-fabrik.net/img/wiki/survivalplug.jpg)
 
