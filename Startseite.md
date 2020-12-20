@@ -58,6 +58,14 @@ Die Keks-Fabrik wird von Contabo gehostet mit einem VPS.
 
 Emuliert wird ein Proxy mit derzeit 5 Servern.
 
+* Proxy
+* Spawn Server (Hub)
+* Survial Server
+* SkyBlock Server
+* JumpAndRun
+
+`Geplant: Event und Kreativ Server`
+
 - **CPU**: AMD EPYC™ 7282
 - **RAM**: 60 GB RAM
 - **HDD**: 1,6 GB SSD
