@@ -76,6 +76,8 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 * Domain Balayacraft.de - 06,99 EUR / Jahr
 * Eigenleistung - Vermutlich unbezahlbar
 
+**Gesamt ca. 70 Euro im Monat**
+
 ***
 
 ### [Plugins](#Plugins)
