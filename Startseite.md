@@ -10,6 +10,10 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 `Der Spawn vom Survival Server am 31.08.2020`
 
+![](https://keks-fabrik.net/img/wiki/winter.jpg)
+
+`Der Spawn vom Survival Server am 20.12.2020 (Winter-Event)`
+
 ***
 
 * [Geschichte](#Geschichte)
