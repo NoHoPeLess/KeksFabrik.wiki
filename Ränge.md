@@ -12,18 +12,18 @@ Diese Ränge kannst du ausschließlich per Spielzeit erreichen.
 
 ### [Ränge](#Ränge)
 
-Auf dem gesamten Netzwerk kannst du den Befehl `/rang` eingeben, dieser zeigt dir Informationen zu den aktuellen Rängen auf der Keks-Fabrik an die du per `/zeit` erhalten kannst an.
+Auf dem gesamten Netzwerk kannst du den Befehl `/rang` eingeben, dieser zeigt dir Informationen zu den aktuellen Rängen auf der Keks-Fabrik an die du per `/zeit` erreichen kannst an.
 
 ![Ränge](https://keks-fabrik.net/img/wiki/rang01.jpg)
 
-**Keksgast:**
+## Keksgast:
 
 ![Ränge](https://keks-fabrik.net/img/wiki/rang02.jpg)
 
-**Keksbewohner:**
+## Keksbewohner:
 
 ![Ränge](https://keks-fabrik.net/img/wiki/rang03.jpg)
 
-**Keksstammi:**
+## Keksstammi:
 
 ![Ränge](https://keks-fabrik.net/img/wiki/rang04.jpg)
