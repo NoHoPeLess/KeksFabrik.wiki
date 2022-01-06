@@ -107,21 +107,21 @@ Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
 
 Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
 
-**Spawn(Hub)-Server: (39)**
+**Spawn(Hub)-Server: (43)**
 
-![](https://keks-fabrik.net/img/wiki/spawnplug.jpg)
+![](https://bilderupload.org/image/84c564934-pluginsspawn.jpg)
 
-**Survival-Server: (59)** (Derzeit sind 3 Plugins mehr aufgrund des Winter Events)
+**Survival-Server: (54)**
 
-![](https://keks-fabrik.net/img/wiki/survivalplug.jpg)
+![](https://bilderupload.org/image/e08565027-pluginssurvival.jpg)
 
-**SkyBlock: (46)**
+**SkyBlock: (XX)** **(Derzeit in Wartung und Vorbereitung zu 1.18.1)**
 
-![](https://keks-fabrik.net/img/wiki/skyblockplug.jpg)
+![]()
 
-**JumpAndRun: (42)**
+**JumpAndRun: (45)**
 
-![](https://keks-fabrik.net/img/wiki/jumpplug.jpg)
+![](https://bilderupload.org/image/3d0165137-pluginsjump.jpg)
 
 ***
 
