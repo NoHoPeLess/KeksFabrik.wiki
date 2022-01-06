@@ -2,6 +2,11 @@
 
 * [Inhalt](#Inhalt)
 * [Ränge](#Ränge)
+* [Keksgast](#Keksgast)
+* [Keksbewohner](#Keksbewohner)
+* [Keksstammi](#Keksstammi)
+* [Kekslegende](#Kekslegende)
+* [Infos](#Infos)
 
 Auf der Keks-Fabrik kannst du verschiedene Ränge Erhalten per Zeit `/zeit`.
 
@@ -15,21 +20,23 @@ Auf dem gesamten Netzwerk kannst du den Befehl `/rang` eingeben, dieser zeigt di
 
 ![Ränge](https://bilderupload.org/image/479565918-rang.jpg)
 
-## Keksgast:
+### [Keksgast](#Keksgast)
 
 ![Ränge](https://bilderupload.org/image/d96e65946-gast.jpg)
 
-## Keksbewohner:
+### [Keksbewohner](#Keksbewohner)
 
 ![Ränge](https://bilderupload.org/image/c37f65975-bewohner.jpg)
 
-## Keksstammi:
+### [Keksstammi](#Keksstammi)
 
 ![Ränge](https://bilderupload.org/image/321c65993-stamm.jpg)
 
-## Kekslegende:
+### [Kekslegende](#Kekslegende)
 
 ![Ränge](https://bilderupload.org/image/fd0e66025-legende.jpg)
+
+### [Infos](#Infos)
 
 **Info: Alle Ränge sind auch farblich in Tableiste sichtbar (TAB)**
 
