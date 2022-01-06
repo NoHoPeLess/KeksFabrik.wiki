@@ -6,14 +6,13 @@
 
 * Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser Zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
 
-![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
-
-![](https://bilderupload.org/image/d90264786-willkommen01.jpg)
-
-
 # Infos rund um das Netzwerk Keks-Fabrik (Alpha 2.0)
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
+
+![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
+
+![](https://bilderupload.org/image/d90264786-willkommen01.jpg)
 
 ![](https://bilderupload.org/image/8a0e63695-survival02.jpg)
 
