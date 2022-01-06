@@ -1,6 +1,12 @@
 ![](https://bilderupload.org/image/636e63363-logo.png)
 
+# Keks-Fabrik Alpha 2.0
+
 Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
+
+![](https://bilderupload.org/image/d90264786-willkommen02.jpg)
+
+![](https://bilderupload.org/image/d90264786-willkommen01.jpg)
 
 
 ### Infos rund um das Netzwerk Keks-Fabrik (Alpha 2.0)
@@ -82,14 +88,14 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 
 * Contabo VPS XL SSD -  26,99 EUR / Monat
 * ~~Nitrado Webhosting - 01,99 EUR / Monat (Kesk-Fabrik)~~
-* Erhaltungskosten - 39,99 EUR / Monat
+* Erhaltungskosten - 15,99 EUR / Monat
 * Zertifikate - 00,00 EUR / Monat (CloudFlare,Let's Encrypt)
 * Privat Webhosting - 00,00 EUR / Monat (Balayacraft)
 * Domain Keks-Fabrik.net - 15,99 EUR / Jahr
 * Domain Balayacraft.de - 06,99 EUR / Jahr
 * Eigenleistung - Vermutlich unbezahlbar
 
-**Gesamt ca. 70 Euro im Monat**
+**Gesamt ca. 45 Euro im Monat**
 
 ***
 
@@ -97,7 +103,7 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 
 Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
 
-Hier könnt ihr Einsehen welche Plugins wir benutzen für mehr Transparenz.
+Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
 
 Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
 
