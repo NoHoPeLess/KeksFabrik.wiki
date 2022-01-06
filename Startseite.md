@@ -59,7 +59,7 @@ Achja ich bin der Sven aka NoHoPeLess, geboren am 29.03.1984 :)
 
 ### [Hardware](#Hardware)
 
-Die Keks-Fabrik wird von Contabo gehostet mit einem VPS.
+Die Keks-Fabrik wird bei Contabo gehostet mit einem VPS.
 
 Emuliert wird ein Proxy mit derzeit 5 Servern.
 
@@ -71,9 +71,9 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 
 `Geplant: Event und Kreativ Server`
 
-- **CPU**: AMD EPYC™ 7282
+- **CPU**: Intel Xeon E5-2630 v4 @ 2.20GHz
 - **RAM**: 60 GB RAM
-- **HDD**: 1,6 GB SSD
+- **HDD**: 400 GB NVMe
 - **LAN**: 1 Gbit/s-Port
 
 ***
@@ -81,7 +81,7 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 ### [Kosten](#Kosten)
 
 * Contabo VPS XL SSD -  26,99 EUR / Monat
-* Nitrado Webhosting - 01,99 EUR / Monat (Kesk-Fabrik)
+* ~~Nitrado Webhosting - 01,99 EUR / Monat (Kesk-Fabrik)~~
 * Erhaltungskosten - 39,99 EUR / Monat
 * Zertifikate - 00,00 EUR / Monat (CloudFlare,Let's Encrypt)
 * Privat Webhosting - 00,00 EUR / Monat (Balayacraft)
