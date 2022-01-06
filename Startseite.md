@@ -12,6 +12,8 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
 
+`So sieht die Keks-Fabrik in der Serverübersicht aus`
+
 ![](https://bilderupload.org/image/d90264786-willkommen01.jpg)
 
 ![](https://bilderupload.org/image/8a0e63695-survival02.jpg)
