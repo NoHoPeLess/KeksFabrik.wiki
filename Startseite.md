@@ -52,7 +52,7 @@ Vor 4 Jahren 2015 beschloss ich das Projekt wieder neu anzufangen unter noch dem
 
 Nach erneuten 4 Jahren "Einzelarbeit" (bis auf Wuppi, der die Entwicklung enorm voran getrieben hat) fühlte ich langsam das der Server bereit wäre für die erste **Alpha 1.0**.
 
-Nun nach insgesamt erneuten 5 Jahren ist er nun als Alpha 1.0 online gegangen. Das Netzwerk ist für jeden frei zugänglich und absolut kostenfrei (alle Kosten übernehme ich) (ein Dank geht noch an SuperDoesi, Admin bei uns für seine enorme Spende).
+Nun nach insgesamt 5 Jahren ist er nun als Alpha 1.0 2020 online gegangen. Das Netzwerk ist für jeden frei zugänglich und absolut kostenfrei (alle Kosten übernehme ich) (ein Dank geht noch an SuperDoesi, Admin bei uns für seine enorme Spende).
 
 Es ist mein Hobby geworden und ich liebe es, daran rum zu werkeln. Leider habe ich aufgrund meiner Arbeit (deswegen auch die lange Zeit der Entwicklung) immer nur wenig Zeit dafür.
 
