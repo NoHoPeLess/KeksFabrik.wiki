@@ -33,3 +33,5 @@ Auf dem gesamten Netzwerk kannst du den Befehl `/rang` eingeben, dieser zeigt di
 ![Ränge](https://bilderupload.org/image/fd0e66025-legende.jpg)
 
 **Info: Alle Ränge sind auch farblich in Tableiste sichtbar (TAB)**
+
+`ACHTUNG: Derzeit funktionieren die Endertruhen Slots aufgrund von Exploits und Version 1.18.1 noch nicht`
