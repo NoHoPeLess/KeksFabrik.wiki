@@ -38,6 +38,6 @@ Auf dem gesamten Netzwerk kannst du den Befehl `/rang` eingeben, dieser zeigt di
 
 ### [Infos](#Infos)
 
-**Info: Alle Ränge sind auch farblich in Tableiste sichtbar (TAB)**
+**Info: Alle Ränge sind auch farblich in der Tableiste sichtbar (TAB)**
 
 `ACHTUNG: Derzeit funktionieren die Endertruhen Slots aufgrund von Exploits und Version 1.18.1 noch nicht`
