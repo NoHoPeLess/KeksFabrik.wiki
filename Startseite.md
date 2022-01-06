@@ -2,7 +2,7 @@
 
 # Keks-Fabrik Alpha 2.0
 
-Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
+* Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser Zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
 
 ![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
 
@@ -115,7 +115,9 @@ Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
 
 ![](https://bilderupload.org/image/e08565027-pluginssurvival.jpg)
 
-**SkyBlock: (XX)** **(Derzeit in Wartung und Vorbereitung zu 1.18.1)**
+**SkyBlock: (XX)** 
+
+**(Derzeit in Wartung und Vorbereitung zu 1.18.1)**
 
 ![]()
 
