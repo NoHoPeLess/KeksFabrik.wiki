@@ -9,7 +9,7 @@ Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In 
 ![](https://bilderupload.org/image/d90264786-willkommen01.jpg)
 
 
-### Infos rund um das Netzwerk Keks-Fabrik (Alpha 2.0)
+# Infos rund um das Netzwerk Keks-Fabrik (Alpha 2.0)
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
 
