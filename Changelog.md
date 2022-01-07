@@ -6,7 +6,7 @@
 
 Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierungen) bereitstellen.
 
-### [Update_02](#Update_02) ``
+### [Update_02](#Update_02)
 
 Test
 
@@ -16,9 +16,11 @@ Test
 
 Test
 
-### [Update_01](#Update_01) `30.12.2021`
+### [Update_01](#Update_01)
 
 Dieses Update beinhaltet lediglich Hotfixes.
+
+`30.12.2021`
 
 ## Gesamtes Netzwerk
 * Alle Server auf 1.18.1 aktualisiert
