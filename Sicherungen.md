@@ -4,7 +4,9 @@
 * [Befehle](#Befehle)
 * [Sicherung_Erstellen](#Sicherung_Erstellen)
 * [Sicherung_Entfernen](#Sicherung_Entfernen)
-* [Vertrauen_Misstrauen](#Vertrauen_Misstrauen)
+* [Vertrauen](#Vertrauen)
+* [Misstrauen](#Misstrauen)
+* [Rollen](#Rollen)
 
 Auf der Keks-Fabrik (Survival) werden alle deine Truhen, Türen, Öfen usw. automatisch auf dich gesichert.
 
@@ -82,4 +84,46 @@ Wie du siehst, kannst du diese auch über das Menü entfernen (beachte jedoch, �
 
 ***
 
-### [Vertrauen_Misstrauen](#Vertrauen_Misstrauen)
+### [Vertrauen](#Vertrauen)
+
+Du kannst natürlich auch Zugriff auf deine Sicherungen für andere gewähren.
+
+Benutze dazu `/sicherung`
+
+![Sicherung](https://bilderupload.org/image/0c9582207-sicherung02.jpg)
+
+![Sicherung](https://bilderupload.org/image/907882492-sicherung03.jpg)
+
+![Sicherung](https://bilderupload.org/image/870182505-sicherung04.jpg)
+
+Jetzt klickst du z.B. auf die Truhe.
+
+Du kannst jetzt ein Menü sehen wo du mehrere Einstellungen hast.
+
+`Mitglieder | Editiere Gruppen | Editiere Flags | Loeschen`
+
+Wir wählen `Mitglieder` aus.
+
+![Sicherung](https://bilderupload.org/image/4f0b83260-sicherung05.jpg)
+
+Jetzt hast du eine Übersicht deiner aktuellen Mitglieder.
+
+![Sicherung](https://bilderupload.org/image/0cdf83527-sicherung06.jpg)
+
+Wir wollen jedoch jemanden auf dieser Sicherung Vertrauen also klicken wir unten auf `Vertraue Spieler`
+
+![Sicherung](https://bilderupload.org/image/654583653-sicherung07.jpg)
+
+Im Chat erscheint nun folgendes:
+
+![Sicherung](https://bilderupload.org/image/654583653-sicherung07.jpg)
+
+Wir müssen nun den Namen der jeweiligen Person in den Chat eingeben und haben somit jemanden zu der Sicherung Vertraut.
+
+Dieser hat somit Zugriff auf die Sicherung.
+
+![Sicherung](https://bilderupload.org/image/46f584237-sicherung10.jpg)
+
+### [Misstrauen](#Misstrauen)
+
+### [Rollen](#Rollen)
