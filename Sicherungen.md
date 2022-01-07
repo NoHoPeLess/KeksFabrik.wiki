@@ -116,7 +116,7 @@ Wir wollen jedoch jemanden auf dieser Sicherung Vertrauen also klicken wir unten
 
 Im Chat erscheint nun folgendes:
 
-![Sicherung](https://bilderupload.org/image/4ff684381-sicherung09.jpg)
+![Sicherung](https://bilderupload.org/image/26dd84479-sicherung09.jpg)
 
 Wir müssen nun den Namen der jeweiligen Person in den Chat eingeben und haben somit jemanden zu der Sicherung Vertraut.
 
