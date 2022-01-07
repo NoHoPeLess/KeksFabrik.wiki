@@ -19,7 +19,7 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 **`/bf get Baum`** - Du erhaelst die Baum Farm
 
-### [Befehle](#Befehle)
+### [Arten](#Arten)
 
 Es gibt 2 Verschiedene Arten von Automatischen Farmen, einmal die Ernte Farm und als zweites die Baum Farm.
 
