@@ -82,6 +82,8 @@ Ihr könnt eure Automatische Farm Bedienen indem ihr diese per Rechtsklick ankli
 
 ![](https://bilderupload.org/image/b5b195358-farm04.jpg)
 
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=V8hruJCAV5c)
+
 [![IMAGE ALT TEXT HERE](https://youtu.be/V8hruJCAV5c)](https://youtu.be/V8hruJCAV5c)
 
 
