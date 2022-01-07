@@ -86,9 +86,7 @@ Füllen könnt ihr diese mit den oben genannten Items [Arten](#Arten).
 
 Ich habe hier mal ein kurzes Video gemacht. Es zeigt euch auch das die Farm sofort anfängt mit der Laufzeit.
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=V8hruJCAV5c
-" target=blank"_blank"><img src="http://img.youtube.com/vi/V8hruJCAV5c/0.jpg" 
-alt="Auto Farm" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=V8hruJCAV5c" target="_blank"><img src="http://img.youtube.com/vi/V8hruJCAV5c/0.jpg" alt="Auto Farm" /></a>
 
 ### [Treibstoff](#Treibstoff)
 
