@@ -86,7 +86,7 @@ Füllen könnt ihr diese mit den oben genannten Items [Arten](#Arten).
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=V8hruJCAV5c
 " target="_blank"><img src="http://img.youtube.com/vi/V8hruJCAV5c/0.jpg" 
-alt="Auto Farm" width="318" height="600" border="10" /></a>
+alt="Auto Farm" width="600" height="600" border="10" /></a>
 
 ### [Treibstoff](#Treibstoff)
 
