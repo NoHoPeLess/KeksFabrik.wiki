@@ -2,10 +2,15 @@
 
 * [Inhalt](#Inhalt)
 * [Update_01](#Update_01)
+* [Update_02](#Update_02)
 
 Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierungen) bereitstellen.
 
 ***
+
+### [Update_02](#Update_02) ``
+
+Test
 
 ### [Update_01](#Update_01) `30.12.2021`
 
