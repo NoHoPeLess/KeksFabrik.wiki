@@ -65,11 +65,11 @@ Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl **`/lands wild`** (d
 
 ![Lands](https://bilderupload.org/image/f26b37072-lands02.jpg)
 
-Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create` (allternativ auch: `/lands create NAME`**
+Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create`
 
-Alternativ kannst du auch einen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**Test**" genommen.
+Alternativ kannst du auch einen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**NoHos-Haus**" genommen.
 
-![Lands](https://keks-fabrik.net/img/wiki/lands03.jpg)
+![Lands](https://bilderupload.org/image/98c736865-lands01.jpg)
 
 Im Chat wird dir nochmals folgendes mitgeteilt: 
 
