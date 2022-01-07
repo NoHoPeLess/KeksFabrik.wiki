@@ -119,4 +119,5 @@ Das Upgrade Menü erreichst du indem du vor deiner Farm stehst und diese mit Rec
 ### [Infos](#Infos)
 
 * Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden.
-* Eine Autmoatische Farm kostet jeweils 5000 Kekse
+* Eine Automatische Farm kostet jeweils 5000 Kekse
+* Die Automatische Farm kann abgebaut werden und ihr behaltet alle Upgrades
