@@ -32,7 +32,7 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 Eine Sicherung erstellst du immer automatisch indem du z.B. eine Truhe platzierst.
 
-**Sicherbar sind derzeit:**
+**Sicherbar sind:**
 
 * Truhe
 * Fass
@@ -46,6 +46,9 @@ Eine Sicherung erstellst du immer automatisch indem du z.B. eine Truhe platziers
 * Schaf
 * Schwein
 * Huhn
+* uvm.
+
+***
 
 Für die Ränge haben wir verschiedene Limitierungen **`/zeit`**.
 
