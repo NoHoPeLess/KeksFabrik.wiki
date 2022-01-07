@@ -88,6 +88,10 @@ Ich habe hier mal ein kurzes Video gemacht. Es zeigt euch auch das die Farm sofo
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=lxGvhwSISqk" target="_blank"><img src="http://img.youtube.com/vi/lxGvhwSISqk/0.jpg" alt="Auto Farm" /></a>
 
+Ihr kommt zum Lagerplatz indem ihr vor eurer Farm steht und diese mit Gebückter Haltung und Rechtklick anklickt.
+
+![](https://bilderupload.org/image/4fb897562-farm10.jpg)
+
 ### [Treibstoff](#Treibstoff)
 
 Die Automatische Farmen benötigen je nachdem welche unterschiedliche Treibstoff Arten.
