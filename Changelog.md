@@ -13,7 +13,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 `Datum: 01.01.2022-00.00.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
 ## Survival Server
-Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
+* Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 
 ### [Update_01](#Update_01)
 
