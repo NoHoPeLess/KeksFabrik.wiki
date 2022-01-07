@@ -10,13 +10,8 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 
 ### [Update_02](#Update_02)
 
-Test
-
-Test
-
-Test
-
-Test
+## Survival Server
+Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 
 ### [Update_01](#Update_01)
 
