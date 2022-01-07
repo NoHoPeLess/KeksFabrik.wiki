@@ -37,4 +37,4 @@ Test
 * Lokalisierungen beim Lands Plugin aktualisiert
 * Farm Welt wurde erneuert `/farm`
 
-Beim Umzug zur 1.18.1 ist mir aufgefallen das derzeit die Spielershops nicht mehr funktionieren sowie das Endertruhen Plugin. Ich werde so schnell es geht nach alternativen Suchen. Sobald ich diese habe werde ich umgehend diese integrieren.
+_Beim Umzug zur 1.18.1 ist mir aufgefallen das derzeit die Spielershops nicht mehr funktionieren sowie das Endertruhen Plugin. Ich werde so schnell es geht nach alternativen Suchen. Sobald ich diese habe werde ich umgehend diese integrieren._
