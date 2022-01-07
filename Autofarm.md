@@ -45,9 +45,17 @@ Mit beiden können versch. Arten gefarmt werden.
 * Eiche
 * Fichte
 
+### [Erstellen](#Erstellen)
 
+Holt euch das Farm Item mit `/bf get Ernte`. Im Chat erscheint folgendes:
 
+![Ränge](https://bilderupload.org/image/fb2693251-farm01.jpg)
 
+Bestätigt dies mit `KLICKEN`. Nun erhaltet ihr das Farm Item und könnt es auf eurem Land Platzieren.
+
+![Ränge](https://bilderupload.org/image/312e93385-farm02.jpg)
+
+`INFO: Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden`
 
 
 
