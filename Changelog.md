@@ -12,5 +12,5 @@ Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisie
 `01.01.2022`
 
 * **Gesamtes Netzwerk**
-* * Vote Icon erneuert
-* * TEST
+** Vote Icon erneuert
+** TEST
