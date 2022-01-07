@@ -8,19 +8,19 @@ Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisie
 
 Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Veränderungen vom Server und schreibe sie dann hierein.
 
-### [Update_02](#Update_02)
+## [Update_02](#Update_02)
 
 `Datum: 01.01.2022-00.00.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
-## Survival Server
+### Survival Server
 * Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 * Am Spawn wurden einige Schilder korrigiert mit aktuellen Verlinkungen zum Wiki
 
-### [Update_01](#Update_01)
+## [Update_01](#Update_01)
 
 `Datum: 01.12.2021-01.01.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
-## Gesamtes Netzwerk
+### Gesamtes Netzwerk
 * Alle Server auf 1.18.1 aktualisiert
 * Gesamte Plugins aktualisiert
 * Das gesamte System wurde auf Java 17 aktualisiert
@@ -31,7 +31,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Jäger Icon bei `/jobs browse` erneuert (Nur Survival, SkyBlock)
 * Erinnerungsnachrichten alle 60 Min, mit dem Verweis Bugs und Fehler im Discord zu melden
 * Netzwerk hat jetzt die Versions Nummer `Alpha 2.0`
-## Survival Server
+### Survival Server
 * Erhaltungskosten der Ländereien deaktiviert
 * Lokalisierungen beim Lands Plugin aktualisiert
 * Farm Welt wurde erneuert `/farm`
