@@ -9,9 +9,11 @@
 
 Auf der Keks-Fabrik (Survival) kannst du dir dein eigenes Stückchen Land erschließen.
 
+![Lands](https://bilderupload.org/image/9ff736901-landslead.jpg)
+
 Das Land kannst du dir Individuell gestallten (Alle Landes Einstellungen sind in einem Menü erreichbar).
 
-![Lands](https://keks-fabrik.net/img/wiki/lands01.jpg)
+![Lands](https://bilderupload.org/image/98c736865-lands01.jpg)
 
 ***
 
