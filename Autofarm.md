@@ -4,6 +4,7 @@
 * [Befehle](#Befehle)
 * [Arten](#Arten)
 * [Erstellen](#Erstellen)
+* [Entfernen](#Entfernen)
 * [Treibstoff](#Treibstoff)
 * [Upgrades](#Upgrades)
 * [Infos](#Infos)
