@@ -105,7 +105,7 @@ Du hast dein Land erfolgreich erweitert.
 
 * Der Erste Chunk kostet 350 Kekse
 * Jeder weitere Chunk kostet 60% mehr
-* Alle Ränge können weniger und mehr Chunks beanspruchen, mehr dazu bei den Rängen
+* Alle Ränge können weniger und mehr Chunks beanspruchen, mehr dazu bei den Rängen: [Ränge](https://github.com/NoHoPeLess/KeksFabrik/wiki/Ränge)
 
 ***
 
