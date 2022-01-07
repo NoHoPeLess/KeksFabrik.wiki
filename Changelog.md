@@ -6,6 +6,8 @@
 
 Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierungen) bereitstellen.
 
+Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Veränderungen vom Server und schreibe sie dann hierein.
+
 ### [Update_02](#Update_02)
 
 Test
@@ -18,7 +20,7 @@ Test
 
 ### [Update_01](#Update_01)
 
-Dieses Update beinhaltet lediglich Hotfixes. `Datum: 30.12.2021`
+`Datum: 30.12.2021` Dieses Update beinhaltet lediglich Hotfixes.
 
 ## Gesamtes Netzwerk
 * Alle Server auf 1.18.1 aktualisiert
