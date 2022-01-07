@@ -59,13 +59,13 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 Wie erstelle ich mir mein eigenes Land?
 
-Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser bist du am Anfang).
+Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser Welt bist du am Anfang).
 
 Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl **`/lands wild`** (du wirst zufällig Teleportiert).
 
-![Lands](https://keks-fabrik.net/img/wiki/lands02.jpg)
+![Lands](https://bilderupload.org/image/f26b37072-lands02.jpg)
 
-Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create`**
+Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create` (allternativ auch: `/lands create NAME`**
 
 Alternativ kannst du auch einen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**Test**" genommen.
 
