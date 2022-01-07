@@ -18,9 +18,7 @@ Test
 
 ### [Update_01](#Update_01)
 
-Dieses Update beinhaltet lediglich Hotfixes.
-
-`30.12.2021`
+Dieses Update beinhaltet lediglich Hotfixes. `Datum: 30.12.2021`
 
 ## Gesamtes Netzwerk
 * Alle Server auf 1.18.1 aktualisiert
