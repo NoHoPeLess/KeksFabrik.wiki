@@ -6,7 +6,7 @@
 * [Sicherung_Entfernen](#Sicherung_Entfernen)
 * [Vertrauen](#Vertrauen)
 * [Misstrauen](#Misstrauen)
-* [Rollen](#Rollen)
+* [Gruppen](#Gruppen)
 
 Auf der Keks-Fabrik (Survival) werden alle deine Truhen, Türen, Öfen usw. automatisch auf dich gesichert.
 
@@ -122,7 +122,7 @@ Wir müssen nun den Namen des Spielers in den Chat eingeben und haben somit jema
 
 ![Sicherung](https://bilderupload.org/image/46f584237-sicherung10.jpg)
 
-`INFO: Natürlich kannst du auch den Befehl `/sicherung trust SPIELERNAME` benutzen, dieser führt dich auch weiter.`
+`INFO: Natürlich kannst du auch den Befehl /sicherung trust SPIELERNAME benutzen, dieser führt dich auch weiter.`
 
 `INFO: Solltest du ein Land besitzen und lädst einen Spieler zu deinem Land ein kann dieser je nachdem wie du die Land-Flags gesetzt hast schon Zugriff auf Truhen usw. haben.`
 
@@ -140,6 +140,16 @@ Im Chat erscheint folgendes:
 
 Nun ist dieser Spieler von der Sicherung entfernt.
 
-`INFO: Natürlich kannst du auch den Befehl `/sicherung untrust SPIELERNAME` benutzen, dieser führt dich auch weiter.`
+`INFO: Natürlich kannst du auch den Befehl /sicherung untrust SPIELERNAME benutzen, dieser führt dich auch weiter.`
 
-### [Rollen](#Rollen)
+### [Gruppen](#Gruppen)
+
+Du kannst auch Gruppen erstellen zur einfacheren Handhabung welche Sicherungs-Typen diese nutzen können.
+
+![Sicherung](https://bilderupload.org/image/c15d90508-sicherung13.jpg)
+
+![Sicherung](https://bilderupload.org/image/4f5c90520-sicherung14.jpg)
+
+Die Gruppen sind teilweise sehr Umfangreich. Das Menü wird euch weiterleiten und helfen.
+
+Solltet ihr weitere Hilfe benötigen versuche ich das hier noch weiter auszuarbeiten.
