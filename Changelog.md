@@ -14,6 +14,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 
 ## Survival Server
 * Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
+* Am Spawn wurden einige Schilder korrigiert mit aktuellen Verlinkungen zum Wiki
 
 ### [Update_01](#Update_01)
 
