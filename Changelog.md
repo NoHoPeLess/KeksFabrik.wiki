@@ -10,12 +10,14 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 
 ### [Update_02](#Update_02)
 
+`Datum: 01.01.2022-00.00.2022` Dieses Update beinhaltet lediglich Hotfixes.
+
 ## Survival Server
 Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 
 ### [Update_01](#Update_01)
 
-`Datum: 30.12.2021` Dieses Update beinhaltet lediglich Hotfixes.
+`Datum: 01.12.2021-01.01.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
 ## Gesamtes Netzwerk
 * Alle Server auf 1.18.1 aktualisiert
