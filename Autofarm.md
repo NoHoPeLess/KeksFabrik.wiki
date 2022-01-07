@@ -84,6 +84,8 @@ Ihr könnt eure Automatische Farm Bedienen indem ihr diese per Rechtsklick ankli
 
 Füllen könnt ihr diese mit den oben genannten Items [Arten](#Arten).
 
+Ich habe hier mal ein kurzes Video gemacht. Es zeigt euch auch das die Farm sofort anfängt mit der Laufzeit.
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=V8hruJCAV5c
 " target="_blank"><img src="http://img.youtube.com/vi/V8hruJCAV5c/0.jpg" 
 alt="Auto Farm" border="10" /></a>
