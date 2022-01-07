@@ -5,13 +5,14 @@
 * [Arten](#Arten)
 * [Erstellen](#Erstellen)
 * [Entfernen](#Entfernen)
+* [Bedienen](#Bedienen)
 * [Treibstoff](#Treibstoff)
 * [Upgrades](#Upgrades)
 * [Infos](#Infos)
 
 Auf der Keks-Fabrik gibt es sogenannte Automatische Farmen. Diese kannst du nutzen um versch. Ernte Typen Automatisch Farmen zu lassen.
 
-![Ränge](https://bilderupload.org/image/000793526-farm00.jpg)
+![](https://bilderupload.org/image/000793526-farm00.jpg)
 
 ***
 
@@ -53,23 +54,55 @@ Mit beiden können versch. Arten gefarmt werden.
 
 Holt euch das Farm Item mit `/bf get Ernte`. Im Chat erscheint folgendes:
 
-![Ränge](https://bilderupload.org/image/fb2693251-farm01.jpg)
+![](https://bilderupload.org/image/fb2693251-farm01.jpg)
 
 Bestätigt dies mit `KLICKEN`. Nun erhaltet ihr das Farm Item und könnt es auf eurem Land Platzieren.
 
-![Ränge](https://bilderupload.org/image/312e93385-farm02.jpg)
+![](https://bilderupload.org/image/312e93385-farm02.jpg)
 
-`INFO: Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden`
+Nun könnt ihr es bei euch auf dem Land oder in einem anderem Land wo euch vertraut wird platzieren auf den Boden.
 
+![](https://bilderupload.org/image/000793526-farm00.jpg)
 
+Glückwunsch! Ihr habt eure erste eigene Automatische Farm erstellt.
 
+### [Entfernen](#Entfernen)
 
+Entfernen könnt ihr die Automatische Farm indem ihr vor eurer Farm steht und diese mit Linksklick anklickt. Es erscheint ein Bestätigungsfenster.
 
+![](https://bilderupload.org/image/34e494488-farm03.jpg)
 
+Bestätigt ihr dies mit JA erhaltet ihr eure volle Farm mit allen vorhanden Upgrades zurück in euer Inventar.
+
+Ihr könnt diese nun wieder neu platzieren.
+
+### [Bedienen](#Bedienen)
+
+Ihr könnt eure Automatische Farm Bedienen indem ihr diese per Rechtsklick anklickt.
+
+![](https://bilderupload.org/image/b5b195358-farm04.jpg)
+
+### [Treibstoff](#Treibstoff)
+
+Die Automatische Farmen benötigen je nachdem welche unterschiedliche Treibstoff Arten.
+
+Klickt eure Farm mit Rechtsklick an und geht auf `Treibstoff`.
+
+![](https://bilderupload.org/image/07a995585-farm05.jpg)
+
+Geht nun unten auf `Treibstoff Items`.
+
+![](https://bilderupload.org/image/610195664-farm07.jpg)
+
+Jetzt könnt ihr sehen welche Items benötigt werden damit die Automatische Farm laufen kann.
+
+![](https://bilderupload.org/image/656295735-farm09.jpg)
+
+Geht wieder zurück ins Treibstoff Menü und fügt z.B. Knochenmehl hinzu. Knochenmehl verlängert die Laufzeit der Farm für weitere 25 Sek.
 
 
 
 
 
 --- Eine farm kostet 5k nur möglich auf survival usw.
-
+`INFO: Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden.`
