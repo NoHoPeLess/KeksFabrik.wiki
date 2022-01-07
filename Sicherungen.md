@@ -8,7 +8,7 @@
 
 Auf der Keks-Fabrik (Survival) werden alle deine Truhen, Türen, Öfen usw. automatisch auf dich gesichert.
 
-![Sicherung](https://keks-fabrik.net/img/wiki/sicherung01.jpg)
+![Sicherung](https://bilderupload.org/image/675482180-sicherung01.jpg)
 
 ***
 
@@ -51,17 +51,17 @@ Für die Ränge haben wir verschiedene Limitierungen **`/zeit`**.
 
 Es ist fast alles über das Menü regelbar **`/sicherung`**.
 
-**Gast:**
+**Keksgast:**
 * 100 Sicherungen max.
-* 2 Mitglieder max.
 
-**Bewohner:**
-* 200 Sicherungen max.
-* 4 Mitglieder max.
+**Keksbewohner:**
+* 400 Sicherungen max.
 
-**Stammi:**
-* 400Sicherungen max.
-* 6 Mitglieder max.
+**Keksstammi:**
+* 1000 Sicherungen max.
+
+**Kekslegende:**
+* Unendlich Sicherungen max.
 
 ***
 
@@ -71,11 +71,11 @@ Am einfachsten ist dies wenn du direkt davor stehst (z.B. Truhe) und diese zerst
 
 Anders geht es auch über das Menü, benutze /sicherung.
 
-![Sicherung](https://keks-fabrik.net/img/wiki/sicherung02.jpg)
+![Sicherung](https://bilderupload.org/image/0c9582207-sicherung02.jpg)
 
-![Sicherung](https://keks-fabrik.net/img/wiki/sicherung03.jpg)
+![Sicherung](https://bilderupload.org/image/907882492-sicherung03.jpg)
 
-![Sicherung](https://keks-fabrik.net/img/wiki/sicherung04.jpg)
+![Sicherung](https://bilderupload.org/image/870182505-sicherung04.jpg)
 
 Wie du siehst, kannst du diese auch über das Menü entfernen (beachte jedoch, über das Menü wird die Sicherung nur entfernt nicht aber zerstört).
 
