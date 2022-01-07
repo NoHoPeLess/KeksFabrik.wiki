@@ -118,14 +118,28 @@ Im Chat erscheint nun folgendes:
 
 ![Sicherung](https://bilderupload.org/image/87ba88712-sicherung11.jpg)
 
-Wir müssen nun den Namen der jeweiligen Person in den Chat eingeben und haben somit jemanden zu der Sicherung Vertraut.
-
-Dieser hat somit Zugriff auf die Sicherung.
+Wir müssen nun den Namen des Spielers in den Chat eingeben und haben somit jemanden zu der Sicherung Vertraut und hat somit Zugriff auf diese.
 
 ![Sicherung](https://bilderupload.org/image/46f584237-sicherung10.jpg)
 
-Natürlich kannst du auch den Befehl `/sicherung trust SPIELERNAME` benutzen, dieser führt dich auch weiter.
+`INFO: Natürlich kannst du auch den Befehl `/sicherung trust SPIELERNAME` benutzen, dieser führt dich auch weiter.`
+
+`INFO: Solltest du ein Land besitzen und lädst einen Spieler zu deinem Land ein kann dieser je nachdem wie du die Land-Flags gesetzt hast schon Zugriff auf Truhen usw. haben.`
 
 ### [Misstrauen](#Misstrauen)
+
+Misstrauen kannst du andere Spieler auch, von Prinzip das gleiche wie oben nur das wir diesmal einen Spieler Misstrauen wollen um diesen von der Sicherung zu entfernen.
+
+Gehe wieder wie unter Vertrauen oben beschrieben ins Menü und Wähle diesmal `Misstraue Spieler`:
+
+![Sicherung](https://bilderupload.org/image/980090060-sicherung12.jpg)
+
+Im Chat erscheint folgendes:
+
+![Sicherung](https://bilderupload.org/image/87ba88712-sicherung11.jpg)
+
+Nun ist dieser Spieler von der Sicherung entfernt.
+
+`INFO: Natürlich kannst du auch den Befehl `/sicherung untrust SPIELERNAME` benutzen, dieser führt dich auch weiter.`
 
 ### [Rollen](#Rollen)
