@@ -82,6 +82,10 @@ Ihr könnt eure Automatische Farm Bedienen indem ihr diese per Rechtsklick ankli
 
 ![](https://bilderupload.org/image/b5b195358-farm04.jpg)
 
+[![IMAGE ALT TEXT HERE](https://youtu.be/V8hruJCAV5c)](https://youtu.be/V8hruJCAV5c)
+
+
+
 ### [Treibstoff](#Treibstoff)
 
 Die Automatische Farmen benötigen je nachdem welche unterschiedliche Treibstoff Arten.
@@ -98,7 +102,7 @@ Jetzt könnt ihr sehen welche Items benötigt werden damit die Automatische Farm
 
 ![](https://bilderupload.org/image/656295735-farm09.jpg)
 
-Geht wieder zurück ins Treibstoff Menü und fügt z.B. Knochenmehl hinzu. Knochenmehl verlängert die Laufzeit der Farm für weitere 25 Sek.
+
 
 
 
