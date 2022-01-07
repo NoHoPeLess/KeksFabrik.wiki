@@ -6,8 +6,11 @@
 * [Erstellen](#Erstellen)
 * [Treibstoff](#Treibstoff)
 * [Upgrades](#Upgrades)
+* [Infos](#Infos)
 
 Auf der Keks-Fabrik gibt es sogenannte Automatische Farmen. Diese kannst du nutzen um versch. Ernte Typen Automatisch Farmen zu lassen.
+
+![Ränge](https://bilderupload.org/image/000793526-farm00.jpg)
 
 ***
 
@@ -63,5 +66,9 @@ Bestätigt dies mit `KLICKEN`. Nun erhaltet ihr das Farm Item und könnt es auf 
 
 
 
-![Ränge](https://bilderupload.org/image/479565918-rang.jpg)
+
+
+
+
+--- Eine farm kostet 5k nur möglich auf survival usw.
 
