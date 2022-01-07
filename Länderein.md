@@ -97,11 +97,11 @@ Benutze nun den Befehl: **`/lands claim`** , du wirst feststellen das du nicht g
 
 Du musst zuerst Kekse in die Landesbank einzahlen mit **`/lands deposit BETRAG`** (dies geht jedoch nur auf deinem zuvor erstelltem Land).
 
-Solltest du dies gemacht haben kannst du jetzt zu der freien Stelle gehen angrenzend zu deinem Land und **`/lands claim`** benutzen.
+Solltest du dies gemacht haben kannst du jetzt zu einer freien Stelle gehen die an deinem Land angrenzt und **`/lands claim`** benutzen.
 
 ![Lands](https://bilderupload.org/image/02c238150-lands07.jpg)
 
-Du hast dein Land erfolgreich erweitert.
+Du hast jetzt dein Land erfolgreich erweitert.
 
 * Der Erste Chunk kostet 350 Kekse
 * Jeder weitere Chunk kostet 60% mehr
