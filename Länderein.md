@@ -75,9 +75,9 @@ Im Chat wird dir nochmals folgendes mitgeteilt:
 
 (Der erste Chunk kostet nichts, jedoch die Land Erstellung kostet 500 Kekse)
 
-![Lands](https://keks-fabrik.net/img/wiki/lands04.jpg)
+![Lands](https://bilderupload.org/image/425437316-lands03.jpg)
 
-Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land (Chunks sind 16x16 Blöcke groß).
+Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land (Chunks sind 16x16xmax.Höhe/Tiefe Blöcke groß).
 
 Du kommst jederzeit zu deinem Land zurück mit dem Befehl **`/lands spawn`**.
 
