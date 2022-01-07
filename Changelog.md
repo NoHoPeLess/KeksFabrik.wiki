@@ -29,10 +29,10 @@ Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sicher
 * Vote Icon erneuert
 * Jäger Icon bei `/jobs browse` erneuert (Nur Survival, SkyBlock)
 * Erinnerungsnachrichten alle 60 Min, mit dem Verweis Bugs und Fehler im Discord zu melden
+* Netzwerk hat jetzt die Versions Nummer `Alpha 2.0`
 ## Survival Server
 * Erhaltungskosten der Ländereien deaktiviert
 * Lokalisierungen beim Lands Plugin aktualisiert
 * Farm Welt wurde erneuert `/farm`
-* Netzwerk hat jetzt die Versions Nummer `Alpha 2.0`
 
 _Beim Umzug zur 1.18.1 ist mir aufgefallen das derzeit die Spielershops nicht mehr funktionieren sowie das Endertruhen Plugin. Ich werde so schnell es geht nach alternativen Suchen. Sobald ich diese habe werde ich umgehend diese integrieren._
