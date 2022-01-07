@@ -112,10 +112,11 @@ Jetzt könnt ihr sehen welche Items benötigt werden damit die Automatische Farm
 
 Mit den Upgrades könnt ihr z.B. die Wachstums Geschwindigkeit erhöhen. Mit jedem Upgrade steigen auch die Kosten für das Upgrade.
 
+Das Upgrade Menü erreichst du indem du vor deiner Farm stehst und diese mit Rechtsklick anklickst.
+
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=gCcSZiIXxLo" target="_blank"><img src="http://img.youtube.com/vi/gCcSZiIXxLo/0.jpg" alt="Auto Farm" /></a>
 
+### [Infos](#Infos)
 
-
-
---- Eine farm kostet 5k nur möglich auf survival usw.
-`INFO: Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden.`
+* Das Farm Item kann nur in der Welt Balaya auf dem Server Survival platziert werden.
+* Eine Autmoatische Farm kostet jeweils 5000 Kekse
