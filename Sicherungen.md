@@ -116,13 +116,15 @@ Wir wollen jedoch jemanden auf dieser Sicherung Vertrauen also klicken wir unten
 
 Im Chat erscheint nun folgendes:
 
-![Sicherung](https://bilderupload.org/image/654583653-sicherung07.jpg)
+![Sicherung](https://bilderupload.org/image/4ff684381-sicherung09.jpg)
 
 Wir müssen nun den Namen der jeweiligen Person in den Chat eingeben und haben somit jemanden zu der Sicherung Vertraut.
 
 Dieser hat somit Zugriff auf die Sicherung.
 
 ![Sicherung](https://bilderupload.org/image/46f584237-sicherung10.jpg)
+
+Natürlich kannst du auch den Befehl `/sicherung trust SPIELERNAME` benutzen, dieser führt dich auch weiter.
 
 ### [Misstrauen](#Misstrauen)
 
