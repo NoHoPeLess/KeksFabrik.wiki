@@ -50,7 +50,7 @@ Eine Sicherung erstellst du immer automatisch indem du z.B. eine Truhe platziers
 * Huhn
 * uvm.
 
-Für die Ränge haben wir verschiedene Limitierungen **`/zeit`**.
+Für die Ränge haben wir verschiedene Limitierungen: [Ränge](https://github.com/NoHoPeLess/KeksFabrik/wiki/Ränge)
 
 Es ist fast alles über das Menü regelbar **`/sicherung`**.
 
