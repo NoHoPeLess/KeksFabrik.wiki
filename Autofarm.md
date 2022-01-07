@@ -108,8 +108,11 @@ Jetzt könnt ihr sehen welche Items benötigt werden damit die Automatische Farm
 
 ![](https://bilderupload.org/image/656295735-farm09.jpg)
 
+### [Upgrades](#Upgrades)
 
+Mit den Upgrades könnt ihr z.B. die Wachstums Geschwindigkeit erhöhen. Mit jedem Upgrade steigen auch die Kosten für das Upgrade.
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=gCcSZiIXxLo" target="_blank"><img src="http://img.youtube.com/vi/gCcSZiIXxLo/0.jpg" alt="Auto Farm" /></a>
 
 
 
