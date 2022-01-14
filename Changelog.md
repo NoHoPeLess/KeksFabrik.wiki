@@ -16,6 +16,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Join und Verlassen Nachricht angepasst mit dem aktuellen Spieler Prefix+Hover (Info beim drüber Fahren)
 * Die Serversoftware wurde aktualisiert (Paper)
 * Chat System aktualisiert
+* Beim Schreiben von z.B. "Lag" wird nun auch die aktuelle TPS des Servers angezeigt
 
 ### Survival Server
 * Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
