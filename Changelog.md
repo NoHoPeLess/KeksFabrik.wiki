@@ -4,7 +4,7 @@
 * [Update_01](#Update_01)
 * [Update_02](#Update_02)
 
-Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierungen) bereitstellen.
+Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierung) bereitstellen.
 
 Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Veränderungen vom Server und schreibe sie dann hierein.
 
@@ -12,10 +12,17 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 
 `Datum: 01.01.2022-00.00.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
+### Gesamtes Netzwerk
+* Join und Verlassen Nachricht angepasst mit dem aktuellen Spieler Prefix+Hover (Info beim drüber Fahren)
+* Die Serversoftware wurde aktualisiert (Paper)
+* Chat System aktualisiert
+
 ### Survival Server
 * Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 * Am Spawn wurden einige Schilder korrigiert mit aktuellen Verlinkungen zum Wiki
-* Join und Verlassen Nachricht angepasst mit dem aktuellen Spieler Prefix+Hover (Info beim drüber Fahren)
+
+### Sonstiges
+* Das Wiki wurde weitesgehend aktualisiert
 
 ## [Update_01](#Update_01)
 
@@ -32,6 +39,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Jäger Icon bei `/jobs browse` erneuert (Nur Survival, SkyBlock)
 * Erinnerungsnachrichten alle 60 Min, mit dem Verweis Bugs und Fehler im Discord zu melden
 * Netzwerk hat jetzt die Versions Nummer `Alpha 2.0`
+
 ### Survival Server
 * Erhaltungskosten der Ländereien deaktiviert
 * Lokalisierungen beim Lands Plugin aktualisiert
