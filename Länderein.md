@@ -59,7 +59,7 @@ Hier Liste ich euch die wichtigsten Befehle im Überblick:
 
 Wie erstelle ich mir mein eigenes Land?
 
-Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser Welt bist du am Anfang).
+Suche dir am besten ein freies Stückchen irgendwo auf der Welt Balaya (in dieser Welt bist du am Anfang auf dem Server Survival).
 
 Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl **`/lands wild`** (du wirst zufällig Teleportiert).
 
