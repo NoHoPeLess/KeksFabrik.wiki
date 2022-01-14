@@ -56,15 +56,15 @@ Nun nach insgesamt 5 Jahren ist er nun als Alpha 1.0 2020 online gegangen. Das N
 
 Es ist mein Hobby geworden und ich liebe es, daran rum zu werkeln. Leider habe ich aufgrund meiner Arbeit (deswegen auch die lange Zeit der Entwicklung) immer nur wenig Zeit dafür.
 
-Es wird für immer kostenlos bleiben für euch, immer gerecht sein (Derzeit belaufen sich die Kosten für alles auf rund 45 Euro im Monat). 
+Es wird für immer kostenlos bleiben für euch, immer gerecht bleiben (Derzeit belaufen sich die Kosten für alles auf rund 45 Euro im Monat). 
 
-Ich versuche immer zu Helfen, genauso wie das hart ersuchte Team, welches nur ausgewählt werden kann sollte mir (NoHo), SuperDoesi und niccy alles passen (ja die niccy ist trozdem der große Boss).
+Ich versuche immer zu Helfen, genauso wie das Team, welches nur ausgewählt werden kann, sollte mir (NoHo), SuperDoesi und niccy alles passen (ja die niccy ist trozdem der große Boss).
 
 Ich hoffe ihr habt Spaß beim Server Netzwerk "Keks-Fabrik". Freue mich auf viele gemeinsame Stunden mit euch.
 
 Solltet ihr Ideen oä. haben, schreibt mir bitte hier: [Discord NoHoPeLess](https://discordapp.com/channels/@me/240845687992877057/)
 
-Achja ich bin der Sven aka NoHoPeLess, geboren am 29.03.1984 :)
+Achja ich bin der Sven aka "NoHoPeLess", geboren am 29.03.1984 :)
 
 ***
 
@@ -72,7 +72,7 @@ Achja ich bin der Sven aka NoHoPeLess, geboren am 29.03.1984 :)
 
 Die Keks-Fabrik wird bei Contabo gehostet mit einem VPS.
 
-Emuliert wird ein Proxy mit derzeit 5 Servern.
+Emuliert wird ein Proxy mit derzeit 4 Servern.
 
 * Proxy
 * Spawn Server (Hub)
@@ -80,7 +80,7 @@ Emuliert wird ein Proxy mit derzeit 5 Servern.
 * SkyBlock Server
 * JumpAndRun
 
-`Geplant: Event und Kreativ Server`
+`Geplante Server: Event und Kreativ Server (Kein genaues Datum)`
 
 - **CPU**: Intel Xeon E5-2630 v4 @ 2.20GHz
 - **RAM**: 60 GB RAM
@@ -110,7 +110,7 @@ Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und f
 
 Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
 
-Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%
+Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%, andere von Spigotmc.org (frei zugänglich).
 
 **Spawn(Hub)-Server: (43)**
 
