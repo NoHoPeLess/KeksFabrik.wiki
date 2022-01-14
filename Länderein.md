@@ -65,19 +65,19 @@ Gehe vom Spawn entweder zu Fuß weg oder benutze den Befehl **`/lands wild`** (d
 
 ![Lands](https://bilderupload.org/image/f26b37072-lands02.jpg)
 
-Solltest du ein geeigneten Baugrund gefunden haben, benutze **`/lands create`
+Solltest du einen geeigneten Baugrund gefunden haben, benutze **`/lands create`**
 
-Alternativ kannst du auch einen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**NoHos-Haus**" genommen.
+Alternativ kannst du auch einen eigenen Namen vergeben für dein Land mit: **`/lands create NAME`**, wir haben in diesem Fall den Namen "**NoHos-Haus**" genommen.
 
 ![Lands](https://bilderupload.org/image/98c736865-lands01.jpg)
 
 Im Chat wird dir nochmals folgendes mitgeteilt: 
 
-(Der erste Chunk kostet nichts, jedoch die Land Erstellung kostet 500 Kekse)
+(Die Land Erstellung kostet 500 Kekse)
 
 ![Lands](https://bilderupload.org/image/425437316-lands03.jpg)
 
-Glückwunsch! Jetzt kannst du schon Bauen auf deinem Land (Chunks sind 16x16xmax.Höhe/Tiefe Blöcke groß).
+Glückwunsch! Jetzt kannst du deiner Kreativität freien lauf lassen auf deinem Land (Chunks sind 16x16xmax.Höhe/Tiefe Blöcke groß).
 
 Du kommst jederzeit zu deinem Land zurück mit dem Befehl **`/lands spawn`**.
 
