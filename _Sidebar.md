@@ -12,3 +12,4 @@
 * [Autofarm](https://github.com/NoHoPeLess/KeksFabrik/wiki/Autofarm)
 * [Voten](https://github.com/NoHoPeLess/KeksFabrik/wiki/Voten)
 * [Haustiere](https://github.com/NoHoPeLess/KeksFabrik/wiki/Haustiere)
+* [FAQ](https://github.com/NoHoPeLess/KeksFabrik/wiki/FAQ)
