@@ -21,9 +21,11 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 ### Survival Server
 * Durch eine Permissions Änderung war es nicht mehr möglich Items etc. zu Sichern, dies wurde behoben
 * Am Spawn wurden einige Schilder korrigiert mit aktuellen Verlinkungen zum Wiki
+* Es war nicht möglich bei Jobs zu Kündigen über das Menü, dies wurde behoben (Taste Q zum Kündigen)
+* Spielershops sollten nun wieder Funktionieren
 
 ### Sonstiges
-* Das Wiki wurde weitesgehend aktualisiert
+* Das Wiki wurde weitestgehend aktualisiert
 
 ## [Update_01](#Update_01)
 
