@@ -1,6 +1,7 @@
 ![](https://bilderupload.org/image/636e63363-logo.png)
 
 # Keks-Fabrik Alpha 2.0
+## IP-Adresse: keks-fabrik.net
 
 ## Tagebuch
 
@@ -13,8 +14,6 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 `So sieht die Keks-Fabrik in der Serverübersicht aus`
 
 ![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
-
-## IP-Adresse: keks-fabrik.net
 
 `Die MOTD Nachricht sobald ihr das Netzwerk betritt`
 
