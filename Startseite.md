@@ -12,9 +12,9 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 `So sieht die Keks-Fabrik in der Serverübersicht aus`
 
-# IP-Adresse: keks-fabrik.net
-
 ![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
+
+## IP-Adresse: keks-fabrik.net
 
 `Die MOTD Nachricht sobald ihr das Netzwerk betritt`
 
