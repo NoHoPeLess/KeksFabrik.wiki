@@ -4,7 +4,7 @@
 
 ***
 
-* [Infos zum Netzwerk](#Infos zum Netzwerk)
+* [Infos_zum_Netzwerk](#Infos_zum_Netzwerk)
 * [Geschichte](#Geschichte)
 * [Hardware](#Hardware)
 * [Kosten](#Kosten)
@@ -13,7 +13,7 @@
 
 ***
 
-### [Infos zum Netzwerk](#Infos zum Netzwerk)
+### [Infos_zum_Netzwerk](#Infos_zum_Netzwerk)
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
 
