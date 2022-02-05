@@ -2,8 +2,6 @@
 
 ### IP-Adresse: keks-fabrik.net
 
-# Keks-Fabrik Alpha 2.0
-
 ## Tagebuch
 
 * `06.01.2022` Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser Zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
