@@ -10,6 +10,8 @@
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
 
+# IP-Adresse: keks-fabrik.net
+
 `So sieht die Keks-Fabrik in der Serverübersicht aus`
 
 ![](https://bilderupload.org/image/bca864807-willkommen02.jpg)
@@ -110,7 +112,7 @@ Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und f
 
 Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
 
-Viele Plugins sind gekauft, ca. 50% einige selbst erstellt ca. 10%, andere von Spigotmc.org (frei zugänglich).
+Viele Plugins sind gekauft ca. 50%, einige sind selbst erstellt ca. 10%, andere von Spigotmc.org gekauft und freie (Spigot ist frei zugänglich).
 
 **Spawn(Hub)-Server: (43)**
 
