@@ -43,6 +43,8 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Erinnerungsnachrichten alle 60 Min, mit dem Verweis Bugs und Fehler im Discord zu melden
 * Netzwerk hat jetzt die Versions Nummer `Alpha 2.0`
 
+* `06.01.2022` Die Keks-Fabrik (Alpha 1.0) war vom Juni 2021 bis Dezember 2021 geschlossen. In dieser Zeit habe ich versucht das Netzwerk zu aktualisieren um es somit Fit für die 1.18.1 zu machen. Im Dezember 2021 habe ich es auch geschafft und somit erhielt das Netzwerk ein weiteres großes Update und hat somit die Alpha 2.0 erreicht.
+
 ### Survival Server
 * Erhaltungskosten der Ländereien deaktiviert
 * Lokalisierungen beim Lands Plugin aktualisiert
