@@ -2,6 +2,16 @@
 
 ### IP-Adresse: keks-fabrik.net
 
+***
+
+* [Geschichte](#Geschichte)
+* [Hardware](#Hardware)
+* [Kosten](#Kosten)
+* [Plugins](#Plugins)
+* [Sonstiges](#Sonstiges)
+
+***
+
 # Infos rund um das Netzwerk Keks-Fabrik (Alpha 2.0)
 
 Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
@@ -25,16 +35,6 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 `Der Spawn vom Survival Server vom 20.12.2020 (Winter-Event)`
 
 ![](https://bilderupload.org/image/7dcd63441-winter.jpg)
-
-***
-
-* [Geschichte](#Geschichte)
-* [Hardware](#Hardware)
-* [Kosten](#Kosten)
-* [Plugins](#Plugins)
-* [Sonstiges](#Sonstiges)
-
-***
 
 ### [Geschichte](#Geschichte)
 
