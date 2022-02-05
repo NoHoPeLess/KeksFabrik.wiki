@@ -36,6 +36,8 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ![](https://bilderupload.org/image/7dcd63441-winter.jpg)
 
+***
+
 ### [Geschichte](#Geschichte)
 
 Es fing alles an mit BalayaCraft ca.2006 einem Projekt von mir selbst und der **niccytron**, immer mit dem Ziel: Mit der Community, für die Community. Mit dem Gedanken jeder ist gleich :)
