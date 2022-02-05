@@ -106,7 +106,7 @@ Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und f
 
 Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
 
-Viele Plugins sind gekauft ca. 50%, einige sind selbst erstellt ca. 10%, andere von Spigotmc.org gekauft und freie (Spigot ist frei zugänglich).
+Viele Plugins sind gekauft ca. 50% (Spigotmc.org), einige sind selbst erstellt ca. 10%, andere von Spigotmc.org frei heruntergeladen.
 
 **Spawn(Hub)-Server: (43)**
 
