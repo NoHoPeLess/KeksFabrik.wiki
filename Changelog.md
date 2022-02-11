@@ -10,7 +10,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 
 ## [Update_02](#Update_02)
 
-`Datum: 01.01.2022-00.00.2022` Dieses Update beinhaltet lediglich Hotfixes.
+`Datum: 01.01.2022-31.01.2022` Dieses Update beinhaltet lediglich Hotfixes.
 
 ### Gesamtes Netzwerk
 * Join und Verlassen Nachricht angepasst mit dem aktuellen Spieler Prefix+Hover (Info beim drüber Fahren)
