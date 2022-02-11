@@ -23,7 +23,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Am Spawn wurden einige Schilder korrigiert mit aktuellen Verlinkungen zum Wiki
 * Es war nicht möglich bei Jobs zu Kündigen über das Menü, dies wurde behoben (Taste Q zum Kündigen)
 * Spielershops sollten nun wieder Funktionieren
-* Das Land Verwaltungs Plugin wurde aktualisiert (Lokalisierung)
+* Das Land Verwaltungs Plugin wurde aktualisiert (Lokalisierung+Menüs)
   * Zufällige Teleportationskosten von 0 auf 100 Kekse angehoben `/lands wild `
 
 ### Sonstiges
