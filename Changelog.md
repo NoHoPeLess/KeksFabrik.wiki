@@ -3,10 +3,24 @@
 * [Inhalt](#Inhalt)
 * [Update_01](#Update_01)
 * [Update_02](#Update_02)
+* [Update_03](#Update_03)
 
 Hier werde ich ab sofort für euch die sogenannte "Changelog" (Server-Aktualisierung) bereitstellen.
 
 Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Veränderungen vom Server und schreibe sie dann hierein.
+
+## [Update_03](#Update_03)
+
+`Datum: 01.05.2022-.29.05.2022` Hotfix Updates und Verbesserungen.
+
+### Survival Server
+* Ländereien werden nicht mehr gelöscht.
+* Das Lands Plugin wurde komplett neu übersetzt.
+* Farm Plugin wurde neu übersetzt und angepasst.
+* Mehrere kleinere Anpassungen.
+
+### Gesamtes Netzwerk
+* AFK Benachrichtigung wurde angepasst.
 
 ## [Update_02](#Update_02)
 
