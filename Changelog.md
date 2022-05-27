@@ -14,13 +14,15 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 `Datum: 01.05.2022-.29.05.2022` Hotfix Updates und Verbesserungen.
 
 ### Survival Server
-* Ländereien werden nicht mehr gelöscht.
-* Das Lands Plugin wurde komplett neu übersetzt.
-* Farm Plugin wurde neu übersetzt und angepasst.
-* Mehrere kleinere Anpassungen.
+* Ländereien werden nicht mehr gelöscht
+* Das Lands Plugin wurde komplett neu übersetzt
+* Farm Plugin wurde neu übersetzt und angepasst
+* Mehrere kleinere Anpassungen (Shop, Job System)
 
 ### Gesamtes Netzwerk
-* AFK Benachrichtigung wurde angepasst.
+* AFK Benachrichtigung wurde angepasst
+* Serversoftware wurde aktualisiert
+* Verschiedene Hotfixes und Verbesserungen
 
 ## [Update_02](#Update_02)
 
