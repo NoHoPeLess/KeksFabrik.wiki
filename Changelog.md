@@ -14,7 +14,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 `Datum: 01.05.2022-.29.05.2022` Hotfix Updates und Verbesserungen.
 
 ### Survival Server
-* Ländereien werden nicht mehr gelöscht
+* Ländereien werden nicht mehr gelöscht (egal nach welcher Zeit, außerdem gibt es keine Steuern oder Erhaltungskosten mehr)
 * Das Lands Plugin wurde komplett neu übersetzt
 * Farm Plugin wurde neu übersetzt und angepasst
 * Mehrere kleinere Anpassungen (Shop, Job System)
