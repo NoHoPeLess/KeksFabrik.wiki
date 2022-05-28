@@ -18,6 +18,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Das Lands Plugin wurde komplett neu übersetzt
 * Farm Plugin wurde neu übersetzt und angepasst
 * Mehrere kleinere Anpassungen (Shop, Job System)
+**Bitte meldet Items die noch fehlen im Adminshop `/shop`**
 
 ### Gesamtes Netzwerk
 * AFK Benachrichtigung wurde angepasst
