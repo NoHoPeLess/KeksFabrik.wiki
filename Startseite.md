@@ -105,6 +105,8 @@ Emuliert wird ein Proxy mit derzeit 4 Servern.
 
 ### [Plugins](#Plugins)
 
+`Stand: 01.01.2022`
+
 Wir benutzen auf der Keks-Fabrik einen Mix aus eigenen Plugins, gekauften -und freien.
 
 Hier könnt ihr sehen welche Plugins wir benutzen für mehr Transparenz.
