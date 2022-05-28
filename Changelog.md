@@ -24,6 +24,9 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 * Serversoftware wurde aktualisiert
 * Verschiedene Hotfixes und Verbesserungen
 
+### - ANMERKUNG -
+Ich werde versuchen als nächstes den SkyBlock Server wieder fit zu machen, dies dauert aber noch etwas, ich arbeite derzeit an den Übersetzungen.
+
 ## [Update_02](#Update_02)
 
 `Datum: 01.01.2022-31.01.2022` Dieses Update beinhaltet lediglich Hotfixes.
