@@ -29,6 +29,7 @@ Diese Changelogs sind sporadisch d.h. ich sammle meistens über 1 Monat alle Ver
 ### - ANMERKUNG -
 * Ich werde versuchen als nächstes den SkyBlock Server wieder fit zu machen, dies dauert aber noch etwas, ich arbeite derzeit an den Übersetzungen.
 * Ich Suche derzeit aktive Minecraftler die mir eventuell helfen könnten dieses Projekt in voller Pracht zu ermöglichen :)
+* Habe so viele Änderungen sowie Lokalisierungen vorgenommen... ich weiß nicht mehr genau was, jedoch waren dies die wichtigsten über diesen Zeitraum
 
 ## [Update_02](#Update_02)
 
