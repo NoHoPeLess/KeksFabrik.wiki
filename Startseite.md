@@ -15,7 +15,7 @@
 
 ### [Infos](#Infos)
 
-# **Hey Ihr, ich habe beschlossen das Servernetzwerk zum 01.05.2023 zu schließen, nachfolgend könnt Ihr hier noch einige Archivierte Informationen einsehen (ohne Bilder, da Server dafür abgeschaltet wurden). Ich danke euch für alles und verbleibe <3.**
+**Hey Ihr, ich habe beschlossen das Servernetzwerk zum 01.05.2023 zu schließen, nachfolgend könnt Ihr hier noch einige Archivierte Informationen einsehen (ohne Bilder, da Server dafür abgeschaltet wurden). Ich danke euch für alles und verbleibe <3.**
 
 `So sieht die Keks-Fabrik in der Serverübersicht aus`
 
