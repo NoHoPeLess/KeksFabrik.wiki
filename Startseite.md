@@ -15,7 +15,7 @@
 
 ### [Infos](#Infos)
 
-Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erhalten, sollte kein Teammitglied online sein.
+**Hey Ihr, ich habe beschlossen das Servernetzwerk zum 01.05.2023 zu schließen, nachfolgend könnt Ihr hier noch einige Archivierte Informationen einsehen (ohne Bilder, da Server dafür abgeschaltet wurden). Ich danke euch für alles und verbleibe <3.**
 
 `So sieht die Keks-Fabrik in der Serverübersicht aus`
 
@@ -41,17 +41,17 @@ Bitte schaut regelmäßig herein um Veränderungen zu Sehen oder um Hilfe zu Erh
 
 ### [Geschichte](#Geschichte)
 
-Es fing alles an mit BalayaCraft ca.2006 einem Projekt von mir selbst und der **niccytron**, immer mit dem Ziel: Mit der Community, für die Community. Mit dem Gedanken jeder ist gleich :)
+Es fing alles an mit BalayaCraft ca.2012 einem Projekt von mir selbst und der **niccytron**, immer mit dem Ziel: Mit der Community, für die Community. Mit dem Gedanken jeder ist gleich :)
 
-BalayaCraft lief ca. 5 Jahre relativ gut, es gab Höhen und Tiefen. 
+BalayaCraft lief ca. 4 Jahre relativ gut, es gab Höhen und Tiefen. 
 
-2011 wurde BalayaCraft geschlossen, es gab verschiedene Auseinandersetzungen mit Teammitgliedern, die Spielerzahl ist rapide gefallen (max. 1 Spieler am Tag | für enormes Geld). Es wurde beschlossen das Projekt aufzugeben.
+2016 wurde BalayaCraft geschlossen, es gab verschiedene Auseinandersetzungen mit Teammitgliedern, die Spielerzahl ist rapide gefallen (max. 1 Spieler am Tag | für enormes Geld). Es wurde beschlossen das Projekt aufzugeben.
 
-Vor 4 Jahren 2015 beschloss ich das Projekt wieder neu anzufangen unter noch dem alten Konzept. Nach mehreren Wochen/Monaten beschloss ich erneut das Projekt komplett anders zu gestalten. Ich wollte weg vom Bezahl System, weg vom Zwang. Einfach ein Server der nach Möglichkeit jedem gefällt.
+Vor 5 Jahren 2018 beschloss ich das Projekt wieder neu anzufangen unter noch dem alten Konzept. Nach mehreren Wochen/Monaten beschloss ich erneut das Projekt komplett anders zu gestalten. Ich wollte weg vom Bezahl System, weg vom Zwang. Einfach ein Server der nach Möglichkeit jedem gefällt.
 
-Nach erneuten 4 Jahren "Einzelarbeit" (bis auf Wuppi, der die Entwicklung enorm voran getrieben hat) fühlte ich langsam das der Server bereit wäre für die erste **Alpha 1.0**.
+Nach erneuten 2 Jahren "Einzelarbeit" (bis auf Wuppi, der die Entwicklung enorm voran getrieben hat) fühlte ich langsam das der Server bereit wäre für die erste **Alpha 1.0** 2020.
 
-Nun nach insgesamt 5 Jahren ist er nun als Alpha 1.0 2020 online gegangen. Das Netzwerk ist für jeden frei zugänglich und absolut kostenfrei (alle Kosten übernehme ich) (ein Dank geht noch an SuperDoesi, Admin bei uns für seine enorme Spende).
+2020 war es soweit und die Alpha ging online. Das Netzwerk ist für jeden frei zugänglich und absolut kostenfrei (alle Kosten übernehme ich) (ein Dank geht noch an SuperDoesi, Admin bei uns für seine enorme Spende).
 
 Es ist mein Hobby geworden und ich liebe es, daran rum zu werkeln. Leider habe ich aufgrund meiner Arbeit (deswegen auch die lange Zeit der Entwicklung) immer nur wenig Zeit dafür.
 
@@ -90,16 +90,16 @@ Emuliert wird ein Proxy mit derzeit 4 Servern.
 
 ### [Kosten](#Kosten)
 
-* Contabo VPS XL SSD -  26,99 EUR / Monat
+* Contabo VPS XL SSD -  31,49 EUR / Monat
 * ~~Nitrado Webhosting - 01,99 EUR / Monat (Kesk-Fabrik)~~
-* Erhaltungskosten - 15,99 EUR / Monat
+* Erhaltungskosten - 16 EUR / Monat
 * Zertifikate - 00,00 EUR / Monat (CloudFlare,Let's Encrypt)
-* Privat Webhosting - 00,00 EUR / Monat (Balayacraft)
+* ~~Privat Webhosting - 00,00 EUR / Monat (Balayacraft)~~
 * Domain Keks-Fabrik.net - 15,99 EUR / Jahr
-* Domain Balayacraft.de - 06,99 EUR / Jahr
+* ~~Domain Balayacraft.de - 06,99 EUR / Jahr~~
 * Eigenleistung - Vermutlich unbezahlbar
 
-**Gesamt ca. 45 Euro im Monat**
+**Gesamt ca. 64 Euro im Monat**
 
 ***
 
